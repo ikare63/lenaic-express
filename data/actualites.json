@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-22T16:40:44.609745Z",
+  "generated_at": "2026-12-22T22:58:37.431423Z",
   "mode": "live",
-  "article_count": 146,
+  "article_count": 149,
   "watch_count": 0,
   "ai": {
     "enabled": true,
     "model": "gpt-5.6-luna",
     "generated_this_run": 0,
-    "requests_this_run": 1,
+    "requests_this_run": 0,
     "article_summary_requests_this_run": 0,
-    "brief_requests_this_run": 1,
-    "pending": 107,
+    "brief_requests_this_run": 0,
+    "pending": 104,
     "blocked_reason": "",
     "budget": {
       "month": "2026-12",
@@ -23,14 +23,14 @@
       "daily_request_limit": 20
     }
   },
-  "brief_status": "generated",
+  "brief_status": "brief_daily_limit",
   "brief": {
     "generated_at": "2026-12-22T16:40:44.609745Z",
     "content_hash": "c4bdcabfeff6d66599ea",
     "model": "gpt-5.6-luna",
     "article_count": 146,
     "theme_count": 7,
-    "stale": false,
+    "stale": true,
     "themes": [
       {
         "category": "politique",
@@ -108,7 +108,7 @@
       "category": "sondages",
       "published_at": "2026-12-21T09:56:59Z",
       "image": "",
-      "score": 167.76,
+      "score": 166.97,
       "matched_keywords": [
         "intentions de vote",
         "élection présidentielle"
@@ -137,7 +137,7 @@
       "category": "sondages",
       "published_at": "2026-12-21T06:00:02Z",
       "image": "",
-      "score": 167.27,
+      "score": 166.48,
       "matched_keywords": [
         "sondage",
         "intentions de vote"
@@ -166,7 +166,7 @@
       "category": "sondages",
       "published_at": "2026-12-20T11:59:34Z",
       "image": "",
-      "score": 165.01,
+      "score": 164.23,
       "matched_keywords": [
         "sondage",
         "intentions de vote"
@@ -195,7 +195,7 @@
       "category": "local",
       "published_at": "2026-12-22T11:57:34Z",
       "image": "",
-      "score": 146.61,
+      "score": 145.82,
       "matched_keywords": [
         "clermont-ferrand",
         "puy-de-dôme"
@@ -224,7 +224,7 @@
       "category": "local",
       "published_at": "2026-12-22T05:35:00Z",
       "image": "",
-      "score": 141.81,
+      "score": 141.03,
       "matched_keywords": [
         "clermont-ferrand",
         "ina"
@@ -243,32 +243,33 @@
       ]
     },
     {
-      "id": "c9bc1986b40d28a8e0",
-      "title": "Jouets à intelligence artificielle : pourquoi cette psychologue du Puy-de-Dôme les juge “dangereux” pour les enfants",
-      "summary": "Jouets à intelligence artificielle : pourquoi cette psychologue du Puy-de-Dôme les juge “dangereux” pour les enfants La Montagne",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbHVuOTc1LVlsX2xfemx3RUZzNGZ5amJySF9OSXlVZG1XNFc2Rk54aWZRNDdULWVKNjVkYnVscllXbVRxV0xxQWxtZWRaX3lBSm5WUElWeWxmZU5lem5CYllta1R6aXh1TUpyZVl1Vk5lcnhtN1NCSTk3MWpHblVDeG1FYlIzYmQ5NG94MUxfamotMUJsVGtIdGRlTnY4MTdiRXh3OEpBWWhtSkxBcThzTVIzTDJjYTlVWEYtZWVCN0hkUTUzWkZnNFpyZVN6QkVEc1NHenNENVpWQ0FtV05PcHNpeVNsMkM1TXhnNmFpek93dS1CRkxJMWV3MTBCOG9aU1FTSXZDSFZsbnpfeExB?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbHVuOTc1LVlsX2xfemx3RUZzNGZ5amJySF9OSXlVZG1XNFc2Rk54aWZRNDdULWVKNjVkYnVscllXbVRxV0xxQWxtZWRaX3lBSm5WUElWeWxmZU5lem5CYllta1R6aXh1TUpyZVl1Vk5lcnhtN1NCSTk3MWpHblVDeG1FYlIzYmQ5NG94MUxfamotMUJsVGtIdGRlTnY4MTdiRXh3OEpBWWhtSkxBcThzTVIzTDJjYTlVWEYtZWVCN0hkUTUzWkZnNFpyZVN6QkVEc1NHenNENVpWQ0FtV05PcHNpeVNsMkM1TXhnNmFpek93dS1CRkxJMWV3MTBCOG9aU1FTSXZDSFZsbnpfeExB?oc=5",
-      "source": "La Montagne",
-      "source_id": "news-clermont",
-      "category": "local",
-      "published_at": "2026-12-22T15:03:00Z",
+      "id": "b19525358045134aae",
+      "title": "Intelligence artificielle | OpenAI, le créateur de ChatGPT, prévoit ouvrir un nouveau bureau à Toronto",
+      "summary": "Intelligence artificielle | OpenAI, le créateur de ChatGPT, prévoit ouvrir un nouveau bureau à Toronto La Presse",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZDZ4bDk3clN3MmJUSHByMHQ1S2pMN3dleVVUNk5zYlVQVTMwSzhMcjBOMFU0b0ZCUW1ja3VzNGQwdWwtd2FNMmQxN29LaE5qemhyMTVTcjFvcThxWi1aN192QWtYWXVrNTR2cjJ5c3ZKTkpUcTcwR1JBbTNENFl3UXRNYWE2eWR2YTV2ejd0VFFZdnlkN3F5MDdCMW5xLThFcHcybjZLa3RraExGcXFwSWN2N2lPakpQWjBzZDF5RlhWY1J1SDhVNmVjVk9tbU5qbnJuMVV1cmhqckMxbG9BX1B3ZzJxX29pcGFj?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZDZ4bDk3clN3MmJUSHByMHQ1S2pMN3dleVVUNk5zYlVQVTMwSzhMcjBOMFU0b0ZCUW1ja3VzNGQwdWwtd2FNMmQxN29LaE5qemhyMTVTcjFvcThxWi1aN192QWtYWXVrNTR2cjJ5c3ZKTkpUcTcwR1JBbTNENFl3UXRNYWE2eWR2YTV2ejd0VFFZdnlkN3F5MDdCMW5xLThFcHcybjZLa3RraExGcXFwSWN2N2lPakpQWjBzZDF5RlhWY1J1SDhVNmVjVk9tbU5qbnJuMVV1cmhqckMxbG9BX1B3ZzJxX29pcGFj?oc=5",
+      "source": "La Presse",
+      "source_id": "news-tech-ai",
+      "category": "tech",
+      "published_at": "2026-12-22T16:34:49Z",
       "image": "",
-      "score": 139.0,
+      "score": 138.2,
       "matched_keywords": [
-        "puy-de-dôme",
-        "intelligence artificielle"
+        "intelligence artificielle",
+        "openai",
+        "chatgpt"
       ],
       "watch_matches": [],
-      "paywalled": true,
-      "content_hash": "4d9197b3d795b8a55ae4",
+      "paywalled": false,
+      "content_hash": "7e69fe8a294bee563ceb",
       "ai_summary": "",
       "ai_summary_basis": "",
       "ai_summary_at": "",
       "ai_summary_model": "",
-      "archive_url": "https://archive.is/https://news.google.com/rss/articles/CBMijwJBVV95cUxNbHVuOTc1LVlsX2xfemx3RUZzNGZ5amJySF9OSXlVZG1XNFc2Rk54aWZRNDdULWVKNjVkYnVscllXbVRxV0xxQWxtZWRaX3lBSm5WUElWeWxmZU5lem5CYllta1R6aXh1TUpyZVl1Vk5lcnhtN1NCSTk3MWpHblVDeG1FYlIzYmQ5NG94MUxfamotMUJsVGtIdGRlTnY4MTdiRXh3OEpBWWhtSkxBcThzTVIzTDJjYTlVWEYtZWVCN0hkUTUzWkZnNFpyZVN6QkVEc1NHenNENVpWQ0FtV05PcHNpeVNsMkM1TXhnNmFpek93dS1CRkxJMWV3MTBCOG9aU1FTSXZDSFZsbnpfeExB?oc=5",
-      "archive_status": "found",
+      "archive_url": "",
+      "archive_status": "not_needed",
       "why_for_you": [
-        "mots-clés : puy-de-dôme, intelligence artificielle"
+        "mots-clés : intelligence artificielle, openai, chatgpt"
       ]
     },
     {
@@ -282,7 +283,7 @@
       "category": "local",
       "published_at": "2026-12-22T06:03:00Z",
       "image": "",
-      "score": 137.87,
+      "score": 137.08,
       "matched_keywords": [
         "clermont-ferrand",
         "auvergne"
@@ -301,32 +302,60 @@
       ]
     },
     {
-      "id": "e64c8b296d29dca281",
-      "title": "Clermont-Ferrand : l'association \"Les Enfants de l'Auvergne\" cherche à recruter pour préserver les traditions",
-      "summary": "Clermont-Ferrand : l'association \"Les Enfants de l'Auvergne\" cherche à recruter pour préserver les traditions La Montagne",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONWk3VkxTMVZwVHNxLTZKYWNQY1M2aXdrYllpRzlzdzRQWGwwcGt4NDhhdmNFRzQzWGV4eDZ0ejJGZkx0OXFvTHV5c3RaSEZHVHVMS2QyVWs5aEEtWjBwSm44akQxdWRFRTZSSFVINUZYaEpQNUdOejdmSnd6b1NlblRLTDlTSnBtMlF4LWFvNEtkZk5aV2hXakxaNXNGakxUb0hfRjRXV3Y0STA1UUVjalllSWtldElVMjNLYWx3THZNWkduZDNYajZHSkh3a25KbWVYV1BQdVV0VFVwZlE0NnZ4MER5QWhHNDJ6enN3NmY4aXhQSVBYNHBrRXJadTNtN1E?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONWk3VkxTMVZwVHNxLTZKYWNQY1M2aXdrYllpRzlzdzRQWGwwcGt4NDhhdmNFRzQzWGV4eDZ0ejJGZkx0OXFvTHV5c3RaSEZHVHVMS2QyVWs5aEEtWjBwSm44akQxdWRFRTZSSFVINUZYaEpQNUdOejdmSnd6b1NlblRLTDlTSnBtMlF4LWFvNEtkZk5aV2hXakxaNXNGakxUb0hfRjRXV3Y0STA1UUVjalllSWtldElVMjNLYWx3THZNWkduZDNYajZHSkh3a25KbWVYV1BQdVV0VFVwZlE0NnZ4MER5QWhHNDJ6enN3NmY4aXhQSVBYNHBrRXJadTNtN1E?oc=5",
+      "id": "8a6176436aabf7408d",
+      "title": "Jouets à intelligence artificielle : pourquoi cette psychologue du Puy-de-Dôme les juge “dangereux” pour les enfants",
+      "summary": "Jouets à intelligence artificielle : pourquoi cette psychologue du Puy-de-Dôme les juge “dangereux” pour les enfants La Montagne",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbHVuOTc1LVlsX2xfemx3RUZzNGZ5amJySF9OSXlVZG1XNFc2Rk54aWZRNDdULWVKNjVkYnVscllXbVRxV0xxQWxtZWRaX3lBSm5WUElWeWxmZU5lem5CYllta1R6aXh1TUpyZVl1Vk5lcnhtN1NCSTk3MWpHblVDeG1FYlIzYmQ5NG94MUxfamotMUJsVGtIdGRlTnY4MTdiRXh3OEpBWWhtSkxBcThzTVIzTDJjYTlVWEYtZWVCN0hkUTUzWkZnNFpyZVN6QkVEc1NHenNENVpWQ0FtV05PcHNpeVNsMkM1TXhnNmFpek93dS1CRkxJMWV3MTBCOG9aU1FTSXZDSFZsbnpfeExB?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbHVuOTc1LVlsX2xfemx3RUZzNGZ5amJySF9OSXlVZG1XNFc2Rk54aWZRNDdULWVKNjVkYnVscllXbVRxV0xxQWxtZWRaX3lBSm5WUElWeWxmZU5lem5CYllta1R6aXh1TUpyZVl1Vk5lcnhtN1NCSTk3MWpHblVDeG1FYlIzYmQ5NG94MUxfamotMUJsVGtIdGRlTnY4MTdiRXh3OEpBWWhtSkxBcThzTVIzTDJjYTlVWEYtZWVCN0hkUTUzWkZnNFpyZVN6QkVEc1NHenNENVpWQ0FtV05PcHNpeVNsMkM1TXhnNmFpek93dS1CRkxJMWV3MTBCOG9aU1FTSXZDSFZsbnpfeExB?oc=5",
       "source": "La Montagne",
-      "source_id": "news-clermont",
+      "source_id": "news-puy-de-dome",
       "category": "local",
-      "published_at": "2026-12-21T05:14:00Z",
+      "published_at": "2026-12-22T15:03:00Z",
       "image": "",
-      "score": 134.77,
+      "score": 135.81,
       "matched_keywords": [
-        "clermont-ferrand",
-        "auvergne"
+        "puy-de-dôme",
+        "intelligence artificielle"
       ],
       "watch_matches": [],
       "paywalled": true,
-      "content_hash": "f00bd5cd6af0e62de44c",
+      "content_hash": "4d9197b3d795b8a55ae4",
       "ai_summary": "",
       "ai_summary_basis": "",
       "ai_summary_at": "",
       "ai_summary_model": "",
-      "archive_url": "https://archive.is/https://news.google.com/rss/articles/CBMiggJBVV95cUxONWk3VkxTMVZwVHNxLTZKYWNQY1M2aXdrYllpRzlzdzRQWGwwcGt4NDhhdmNFRzQzWGV4eDZ0ejJGZkx0OXFvTHV5c3RaSEZHVHVMS2QyVWs5aEEtWjBwSm44akQxdWRFRTZSSFVINUZYaEpQNUdOejdmSnd6b1NlblRLTDlTSnBtMlF4LWFvNEtkZk5aV2hXakxaNXNGakxUb0hfRjRXV3Y0STA1UUVjalllSWtldElVMjNLYWx3THZNWkduZDNYajZHSkh3a25KbWVYV1BQdVV0VFVwZlE0NnZ4MER5QWhHNDJ6enN3NmY4aXhQSVBYNHBrRXJadTNtN1E?oc=5",
+      "archive_url": "https://archive.is/https://news.google.com/rss/articles/CBMijwJBVV95cUxNbHVuOTc1LVlsX2xfemx3RUZzNGZ5amJySF9OSXlVZG1XNFc2Rk54aWZRNDdULWVKNjVkYnVscllXbVRxV0xxQWxtZWRaX3lBSm5WUElWeWxmZU5lem5CYllta1R6aXh1TUpyZVl1Vk5lcnhtN1NCSTk3MWpHblVDeG1FYlIzYmQ5NG94MUxfamotMUJsVGtIdGRlTnY4MTdiRXh3OEpBWWhtSkxBcThzTVIzTDJjYTlVWEYtZWVCN0hkUTUzWkZnNFpyZVN6QkVEc1NHenNENVpWQ0FtV05PcHNpeVNsMkM1TXhnNmFpek93dS1CRkxJMWV3MTBCOG9aU1FTSXZDSFZsbnpfeExB?oc=5",
       "archive_status": "found",
       "why_for_you": [
-        "mots-clés : clermont-ferrand, auvergne"
+        "mots-clés : puy-de-dôme, intelligence artificielle"
+      ]
+    },
+    {
+      "id": "a513bcd6ec66beafba",
+      "title": "Présidentielle: le sondeur Jérôme Fourquet constate un écart inédit \"depuis 30 ou 40 ans\" entre les intentions de vote des jeunes et des plus âgés",
+      "summary": "Présidentielle: le sondeur Jérôme Fourquet constate un écart inédit \"depuis 30 ou 40 ans\" entre les intentions de vote des jeunes et des plus âgés BFM",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNaXVvcEI4TlhjRDNvMDBOd2VMVEVvQmhpMW5WWDJTLUNkUWxWYzBjcmd3RTdzSXdoMTctRi1uZlhWQ0ZwQndaOG9QT1kwQVNmMjlxSU9RakpVdWRueHdJVUwtYkFweHFhWmc2ZGVIak9iLTRxMkM2QktIMEVwT01tM0hyN0tqRlVBQjNCWWRJbkxnUzRqelBhVDk5WmtYSHRhRXZGR0JCSzFZREhQblJzV1VXeHhMRUNMMU9Dc01mcnFFUnJTUnEzRlFLSGh4NktCYzctaDNRd1Q0aFFLbGw2T1NsbEs5LTk2WFoyaFdfNWFBYklPbGNPT2l3bUg4ZHNrRTZGaG9NRHZoS3BpcU92UEdnYUpjWkZ5ZS1ETmtiRzdPZlpKUm5DS1R4OG44R3BpUTBQbVVwXzU0cVh2SWNIS1RHTQ?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNaXVvcEI4TlhjRDNvMDBOd2VMVEVvQmhpMW5WWDJTLUNkUWxWYzBjcmd3RTdzSXdoMTctRi1uZlhWQ0ZwQndaOG9QT1kwQVNmMjlxSU9RakpVdWRueHdJVUwtYkFweHFhWmc2ZGVIak9iLTRxMkM2QktIMEVwT01tM0hyN0tqRlVBQjNCWWRJbkxnUzRqelBhVDk5WmtYSHRhRXZGR0JCSzFZREhQblJzV1VXeHhMRUNMMU9Dc01mcnFFUnJTUnEzRlFLSGh4NktCYzctaDNRd1Q0aFFLbGw2T1NsbEs5LTk2WFoyaFdfNWFBYklPbGNPT2l3bUg4ZHNrRTZGaG9NRHZoS3BpcU92UEdnYUpjWkZ5ZS1ETmtiRzdPZlpKUm5DS1R4OG44R3BpUTBQbVVwXzU0cVh2SWNIS1RHTQ?oc=5",
+      "source": "BFM",
+      "source_id": "sondages-elections",
+      "category": "sondages",
+      "published_at": "2026-12-21T08:32:51Z",
+      "image": "",
+      "score": 134.8,
+      "matched_keywords": [
+        "intentions de vote"
+      ],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "87dfbca1c8a27b12ef68",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "mots-clés : intentions de vote"
       ]
     },
     {
@@ -340,7 +369,7 @@
       "category": "sondages",
       "published_at": "2026-12-22T08:02:00Z",
       "image": "",
-      "score": 134.52,
+      "score": 133.73,
       "matched_keywords": [
         "sondage"
       ],
@@ -368,7 +397,7 @@
       "category": "sondages",
       "published_at": "2026-12-21T20:53:41Z",
       "image": "",
-      "score": 133.13,
+      "score": 132.34,
       "matched_keywords": [
         "sondage"
       ],
@@ -396,7 +425,7 @@
       "category": "sondages",
       "published_at": "2026-12-20T06:58:00Z",
       "image": "",
-      "score": 132.39,
+      "score": 131.6,
       "matched_keywords": [
         "intentions de vote"
       ],
@@ -414,34 +443,6 @@
       ]
     },
     {
-      "id": "8728c897d7a67814ad",
-      "title": "Présidentielle 2027 : qu'indiquent les sondages ?",
-      "summary": "Présidentielle 2027 : qu'indiquent les sondages ? Touteleurope.eu",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeGFBSEw3QkFmOEQ3RTNQOTBnbUk3NFZybWh1S1VjN05GaXVhMURPa3lGREZlQzFmek5jWUt6bVZ4MmlsSl82NGVkY2RxTk9YQ182S1hJdjJjZUg5a25NTXBaOU01T3pnZ3VfZXFTcEt5Y3pEUnZHLVpfd3pCSF9Nam9jSVRLY3Y3M1k4Zm5CLXhFMlNwbzlTUjFPTzlnT0ROZ0dIWjJGNWFDUQ?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeGFBSEw3QkFmOEQ3RTNQOTBnbUk3NFZybWh1S1VjN05GaXVhMURPa3lGREZlQzFmek5jWUt6bVZ4MmlsSl82NGVkY2RxTk9YQ182S1hJdjJjZUg5a25NTXBaOU01T3pnZ3VfZXFTcEt5Y3pEUnZHLVpfd3pCSF9Nam9jSVRLY3Y3M1k4Zm5CLXhFMlNwbzlTUjFPTzlnT0ROZ0dIWjJGNWFDUQ?oc=5",
-      "source": "Touteleurope.eu",
-      "source_id": "sondages-elections",
-      "category": "sondages",
-      "published_at": "2026-12-21T08:00:00Z",
-      "image": "",
-      "score": 131.52,
-      "matched_keywords": [
-        "sondage"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : sondage"
-      ]
-    },
-    {
       "id": "5cc69242efc75fc083",
       "title": "Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard se talonnent pour accéder au second tour, selon un nouveau sondage",
       "summary": "Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard se talonnent pour accéder au second tour, selon un nouveau sondage CNews",
@@ -452,7 +453,7 @@
       "category": "sondages",
       "published_at": "2026-12-20T10:24:53Z",
       "image": "",
-      "score": 129.42,
+      "score": 128.63,
       "matched_keywords": [
         "sondage"
       ],
@@ -480,7 +481,7 @@
       "category": "sondages",
       "published_at": "2026-12-20T15:02:00Z",
       "image": "",
-      "score": 129.39,
+      "score": 128.61,
       "matched_keywords": [
         "sondage"
       ],
@@ -508,7 +509,7 @@
       "category": "sondages",
       "published_at": "2026-12-20T14:36:08Z",
       "image": "",
-      "score": 129.34,
+      "score": 128.55,
       "matched_keywords": [
         "sondage"
       ],
@@ -536,7 +537,7 @@
       "category": "sondages",
       "published_at": "2026-12-20T11:49:54Z",
       "image": "",
-      "score": 128.99,
+      "score": 128.21,
       "matched_keywords": [
         "sondage"
       ],
@@ -564,7 +565,7 @@
       "category": "sondages",
       "published_at": "2026-12-20T11:20:00Z",
       "image": "",
-      "score": 128.93,
+      "score": 128.14,
       "matched_keywords": [
         "sondage"
       ],
@@ -592,7 +593,7 @@
       "category": "sondages",
       "published_at": "2026-12-20T09:36:23Z",
       "image": "",
-      "score": 128.72,
+      "score": 127.93,
       "matched_keywords": [
         "sondage"
       ],
@@ -620,7 +621,7 @@
       "category": "sondages",
       "published_at": "2026-12-20T08:00:00Z",
       "image": "",
-      "score": 128.52,
+      "score": 127.73,
       "matched_keywords": [
         "sondage"
       ],
@@ -648,7 +649,7 @@
       "category": "sondages",
       "published_at": "2026-12-19T08:00:00Z",
       "image": "",
-      "score": 125.52,
+      "score": 124.73,
       "matched_keywords": [
         "sondage"
       ],
@@ -676,7 +677,7 @@
       "category": "sondages",
       "published_at": "2026-12-19T08:00:00Z",
       "image": "",
-      "score": 125.52,
+      "score": 124.73,
       "matched_keywords": [
         "sondage"
       ],
@@ -694,6 +695,34 @@
       ]
     },
     {
+      "id": "3f101a0230d9279165",
+      "title": "Clermont-Ferrand interdit la circulation à vélo dans le centre-ville",
+      "summary": "Clermont-Ferrand interdit la circulation à vélo dans le centre-ville franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQS0p6QlNpZF9PNzhRTmhkQy1ucXAzZlZVdkpsSmNzMlM4ZHlMWW11NWRFZ2RhMGY1RS1aUXNneUhwXzBuZzRmV3Q2SU1Zak9VMmJrVVZSM2dMejVZRTdaVU5XZGlTLUttekU2NkF2aE9aOTNGT2NHV0JwbE0wdnR0bzR5Zy1yQzVocDREdlVQd05RT1JPdUwzVGNXVExUTkxpUEhtdlFrV3ZPbFY2Xzl1TkRUSXYzMDBHRVFUMFpVN0RLcTZCaVBjTzQwbnJvazFNdm52bFZyemZ0YXhlUTNHalBJdko4T09YYmt4eGxPV09XbDg5MTdV?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQS0p6QlNpZF9PNzhRTmhkQy1ucXAzZlZVdkpsSmNzMlM4ZHlMWW11NWRFZ2RhMGY1RS1aUXNneUhwXzBuZzRmV3Q2SU1Zak9VMmJrVVZSM2dMejVZRTdaVU5XZGlTLUttekU2NkF2aE9aOTNGT2NHV0JwbE0wdnR0bzR5Zy1yQzVocDREdlVQd05RT1JPdUwzVGNXVExUTkxpUEhtdlFrV3ZPbFY2Xzl1TkRUSXYzMDBHRVFUMFpVN0RLcTZCaVBjTzQwbnJvazFNdm52bFZyemZ0YXhlUTNHalBJdko4T09YYmt4eGxPV09XbDg5MTdV?oc=5",
+      "source": "franceinfo",
+      "source_id": "news-clermont",
+      "category": "local",
+      "published_at": "2026-12-22T21:00:02Z",
+      "image": "",
+      "score": 122.95,
+      "matched_keywords": [
+        "clermont-ferrand"
+      ],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "mots-clés : clermont-ferrand"
+      ]
+    },
+    {
       "id": "85a858bc9e2631389a",
       "title": "Intentions de vote présidentielle 2027 : notre méthode",
       "summary": "Intentions de vote présidentielle 2027 : notre méthode mesinfos",
@@ -704,7 +733,7 @@
       "category": "sondages",
       "published_at": "2026-12-17T08:00:00Z",
       "image": "",
-      "score": 123.52,
+      "score": 122.73,
       "matched_keywords": [
         "intentions de vote"
       ],
@@ -722,6 +751,62 @@
       ]
     },
     {
+      "id": "c59260c05a7adb6d43",
+      "title": "Malgré ses \"remords\", l'un des deux suspects dans l'incendie mortel de l'impasse Perrier, à Clermont-Ferrand, reste en prison",
+      "summary": "Malgré ses \"remords\", l'un des deux suspects dans l'incendie mortel de l'impasse Perrier, à Clermont-Ferrand, reste en prison La Montagne",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPQkJrTV8xcldQQ1lKdXJxT3R3U1BjZ3NmZHVsLTdHYnRGUUhzTDZIUi14cnJDWWlDTTJlSG5QcTdjdVJkS2l6aHlVMFQtcHFZaURMeldVc0FQYUx5NGp6Nlp6RmhuWl9GNjJzUFk4UjYwOWVfWDhObVBRUVFWOW0wYjg3Uy16V0VJUmNiRWVobTI4cl93RzI1YVROS190NXQxZ194aTM0RnlSc014QWVGNWlLMk1leU9fdG1VQ0Z1TmxCR0tpUDdYeVY4YVVxdFEtYVpoYzloU3BZWlU2SGFPdFBNTkZDSmctUzRtOWJSU0lxZUlNb2VZUE52REtQN0lHckJGSnJWLVVYNzlUYTlaVTVFeEs5Tng4ejM0bg?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPQkJrTV8xcldQQ1lKdXJxT3R3U1BjZ3NmZHVsLTdHYnRGUUhzTDZIUi14cnJDWWlDTTJlSG5QcTdjdVJkS2l6aHlVMFQtcHFZaURMeldVc0FQYUx5NGp6Nlp6RmhuWl9GNjJzUFk4UjYwOWVfWDhObVBRUVFWOW0wYjg3Uy16V0VJUmNiRWVobTI4cl93RzI1YVROS190NXQxZ194aTM0RnlSc014QWVGNWlLMk1leU9fdG1VQ0Z1TmxCR0tpUDdYeVY4YVVxdFEtYVpoYzloU3BZWlU2SGFPdFBNTkZDSmctUzRtOWJSU0lxZUlNb2VZUE52REtQN0lHckJGSnJWLVVYNzlUYTlaVTVFeEs5Tng4ejM0bg?oc=5",
+      "source": "La Montagne",
+      "source_id": "news-clermont",
+      "category": "local",
+      "published_at": "2026-12-22T17:13:00Z",
+      "image": "",
+      "score": 122.48,
+      "matched_keywords": [
+        "clermont-ferrand"
+      ],
+      "watch_matches": [],
+      "paywalled": true,
+      "content_hash": "d229dc630639798feb34",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "https://archive.is/https://news.google.com/rss/articles/CBMinAJBVV95cUxPQkJrTV8xcldQQ1lKdXJxT3R3U1BjZ3NmZHVsLTdHYnRGUUhzTDZIUi14cnJDWWlDTTJlSG5QcTdjdVJkS2l6aHlVMFQtcHFZaURMeldVc0FQYUx5NGp6Nlp6RmhuWl9GNjJzUFk4UjYwOWVfWDhObVBRUVFWOW0wYjg3Uy16V0VJUmNiRWVobTI4cl93RzI1YVROS190NXQxZ194aTM0RnlSc014QWVGNWlLMk1leU9fdG1VQ0Z1TmxCR0tpUDdYeVY4YVVxdFEtYVpoYzloU3BZWlU2SGFPdFBNTkZDSmctUzRtOWJSU0lxZUlNb2VZUE52REtQN0lHckJGSnJWLVVYNzlUYTlaVTVFeEs5Tng4ejM0bg?oc=5",
+      "archive_status": "found",
+      "why_for_you": [
+        "mots-clés : clermont-ferrand"
+      ]
+    },
+    {
+      "id": "c0c0f0927b2d63290a",
+      "title": "L'A dmr de Saint-Just-la-Pendue célèbre Noël avec ses salariés et bénévoles",
+      "summary": "L'A dmr de Saint-Just-la-Pendue célèbre Noël avec ses salariés et bénévoles Le Pays Roannais",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZFhIUlhaYWlKRkJMVkdMdVZheURFbmhZaG9OYmxzTk5vNjFNVG80Y3cxQXRpT2JYckxQclpqUGN5WDZ2WG11VjN4amU0aXdhMWd4ZW5Ub1c4bzg3MDRyNkhFTlo2UEI3Z1R4SHV0ODBCX2hXajd2Wk5NeDdzZmE1X2YwVFRVcVlzbjljTnB0Qy0zQTVRN1lRTDd1U0dZeV9JRm0wR2wxcXlwN29SaThRMUVnV1MwOU8zU0h0QnFQeFRaa3pqODFTMzlZajNCMlJORTVDUEdrNzJBZDRDYnJ3?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZFhIUlhaYWlKRkJMVkdMdVZheURFbmhZaG9OYmxzTk5vNjFNVG80Y3cxQXRpT2JYckxQclpqUGN5WDZ2WG11VjN4amU0aXdhMWd4ZW5Ub1c4bzg3MDRyNkhFTlo2UEI3Z1R4SHV0ODBCX2hXajd2Wk5NeDdzZmE1X2YwVFRVcVlzbjljTnB0Qy0zQTVRN1lRTDd1U0dZeV9JRm0wR2wxcXlwN29SaThRMUVnV1MwOU8zU0h0QnFQeFRaa3pqODFTMzlZajNCMlJORTVDUEdrNzJBZDRDYnJ3?oc=5",
+      "source": "Le Pays Roannais",
+      "source_id": "news-loire-roannais",
+      "category": "local",
+      "published_at": "2026-12-22T05:42:00Z",
+      "image": "",
+      "score": 122.44,
+      "matched_keywords": [
+        "saint-just-la-pendue"
+      ],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "1d5d4bd483d26a4b7e80",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "mots-clés : saint-just-la-pendue"
+      ]
+    },
+    {
       "id": "bc22da2756bc4c07d2",
       "title": "Ils cherchent un trésor dans une maison de Clermont-Ferrand et trouvent la police",
       "summary": "Ils cherchent un trésor dans une maison de Clermont-Ferrand et trouvent la police La Montagne",
@@ -732,7 +817,7 @@
       "category": "local",
       "published_at": "2026-12-22T15:59:00Z",
       "image": "",
-      "score": 123.11,
+      "score": 122.33,
       "matched_keywords": [
         "clermont-ferrand"
       ],
@@ -760,7 +845,7 @@
       "category": "local",
       "published_at": "2026-12-22T15:31:00Z",
       "image": "",
-      "score": 123.05,
+      "score": 122.27,
       "matched_keywords": [
         "clermont-ferrand"
       ],
@@ -788,7 +873,7 @@
       "category": "sondages",
       "published_at": "2026-12-18T08:26:32Z",
       "image": "",
-      "score": 122.57,
+      "score": 121.78,
       "matched_keywords": [
         "sondage"
       ],
@@ -816,7 +901,7 @@
       "category": "local",
       "published_at": "2026-12-22T11:33:00Z",
       "image": "",
-      "score": 122.56,
+      "score": 121.77,
       "matched_keywords": [
         "clermont-ferrand"
       ],
@@ -844,7 +929,7 @@
       "category": "local",
       "published_at": "2026-12-22T11:13:00Z",
       "image": "",
-      "score": 122.52,
+      "score": 121.73,
       "matched_keywords": [
         "clermont-ferrand"
       ],
@@ -862,35 +947,6 @@
       ]
     },
     {
-      "id": "fce993740e1ba8115b",
-      "title": "Burkina Faso : 40 experts mobilisés pour développer une intelligence artificielle souveraine",
-      "summary": "Burkina Faso : 40 experts mobilisés pour développer une intelligence artificielle souveraine Sahel Intelligence",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaTJLTkVTeC1oYmZ6S1RrV0RMVU9HM05BLXB6QTdUajNSdFdmUFlMVGY4WVJYa3dqY0Q5clI4S2ZhWm1BWWw0aXdsMW5JVl80ejUtRE83WTZrU2dhb2lEX1ZaYWswd1FRM2tLNDFFU1Zza3F3OUJWWXRMd3pHVUUtaWZDTTBTUEx6VlhIX0FUeWVrWEFzbXUyRERLOXFteDRQUjYyTmZWdURUaExBWGdPWnVwYzRwLVRhTlRsVWFUSzYyWDRtSHYzRWF1VmE?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaTJLTkVTeC1oYmZ6S1RrV0RMVU9HM05BLXB6QTdUajNSdFdmUFlMVGY4WVJYa3dqY0Q5clI4S2ZhWm1BWWw0aXdsMW5JVl80ejUtRE83WTZrU2dhb2lEX1ZaYWswd1FRM2tLNDFFU1Zza3F3OUJWWXRMd3pHVUUtaWZDTTBTUEx6VlhIX0FUeWVrWEFzbXUyRERLOXFteDRQUjYyTmZWdURUaExBWGdPWnVwYzRwLVRhTlRsVWFUSzYyWDRtSHYzRWF1VmE?oc=5",
-      "source": "Sahel Intelligence",
-      "source_id": "news-tech-ai",
-      "category": "tech",
-      "published_at": "2026-12-22T11:09:56Z",
-      "image": "",
-      "score": 122.31,
-      "matched_keywords": [
-        "ina",
-        "intelligence artificielle"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "edf7c13f2de4bb4c72fd",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : ina, intelligence artificielle"
-      ]
-    },
-    {
       "id": "24f3cd0365d848a31c",
       "title": "Pourquoi plus de 400 places de stationnement vont être transformées à Clermont-Ferrand",
       "summary": "Pourquoi plus de 400 places de stationnement vont être transformées à Clermont-Ferrand France 3 Régions",
@@ -901,7 +957,7 @@
       "category": "local",
       "published_at": "2026-12-22T09:01:01Z",
       "image": "",
-      "score": 122.24,
+      "score": 121.45,
       "matched_keywords": [
         "clermont-ferrand"
       ],
@@ -929,7 +985,7 @@
       "category": "sondages",
       "published_at": "2026-12-18T05:00:08Z",
       "image": "",
-      "score": 122.14,
+      "score": 121.35,
       "matched_keywords": [
         "sondage"
       ],
@@ -957,7 +1013,7 @@
       "category": "local",
       "published_at": "2026-12-22T06:51:00Z",
       "image": "",
-      "score": 121.97,
+      "score": 121.18,
       "matched_keywords": [
         "clermont-ferrand"
       ],
@@ -985,7 +1041,7 @@
       "category": "local",
       "published_at": "2026-12-22T06:12:00Z",
       "image": "",
-      "score": 121.89,
+      "score": 121.1,
       "matched_keywords": [
         "clermont-ferrand"
       ],
@@ -1013,7 +1069,7 @@
       "category": "local",
       "published_at": "2026-12-22T06:08:00Z",
       "image": "",
-      "score": 121.88,
+      "score": 121.09,
       "matched_keywords": [
         "clermont-ferrand"
       ],
@@ -1041,7 +1097,7 @@
       "category": "local",
       "published_at": "2026-12-22T04:45:00Z",
       "image": "",
-      "score": 121.71,
+      "score": 120.92,
       "matched_keywords": [
         "clermont-ferrand"
       ],
@@ -1069,7 +1125,7 @@
       "category": "local",
       "published_at": "2026-12-22T04:41:00Z",
       "image": "",
-      "score": 121.7,
+      "score": 120.91,
       "matched_keywords": [
         "clermont-ferrand"
       ],
@@ -1097,7 +1153,7 @@
       "category": "histoire",
       "published_at": "2026-12-22T12:07:46Z",
       "image": "https://france3-regions.franceinfo.fr/image/kjGmX0dk0IHzn445oGpGeIpCYXk/930x620/filters:format(webp)/regions/2026/12/20/6b28089b7c22c204006940.jpg",
-      "score": 121.23,
+      "score": 120.44,
       "matched_keywords": [
         "auvergne",
         "patrimoine",
@@ -1127,7 +1183,7 @@
       "category": "local",
       "published_at": "2026-12-21T17:36:00Z",
       "image": "",
-      "score": 120.32,
+      "score": 119.53,
       "matched_keywords": [
         "clermont-ferrand"
       ],
@@ -1155,7 +1211,7 @@
       "category": "local",
       "published_at": "2026-12-21T17:00:00Z",
       "image": "",
-      "score": 120.24,
+      "score": 119.45,
       "matched_keywords": [
         "clermont-ferrand"
       ],
@@ -1183,7 +1239,7 @@
       "category": "local",
       "published_at": "2026-12-21T16:29:57Z",
       "image": "",
-      "score": 120.18,
+      "score": 119.39,
       "matched_keywords": [
         "clermont-ferrand"
       ],
@@ -1201,23 +1257,23 @@
       ]
     },
     {
-      "id": "9d6368d2397e2b068b",
-      "title": "Clermont-Ferrand : un cirque installé dans la zone du Brézet sous le coup d'une demande d'expulsion",
-      "summary": "Clermont-Ferrand : un cirque installé dans la zone du Brézet sous le coup d'une demande d'expulsion ici.fr",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPYmhpUDNra3JheE1BTW9nczFwV1d0SmIyWEx5VllqM3lZNVpXN29kdjVsd29PSDBLTWUyaXl2cnYtS3RwZXgyVFhJVV9hYVJTM0doRzU4Nks1Z09sZEIwZWZ5TWh3eFQwNWczUXd1QUR4eHE5M042eWZiUW5DcUdOdEhVbUNCYUhpdU9Kbi00am1HeTR4U0pRTndiOUYwRUVJckdBZ2FYN3FWTmNGUXl6ajFlTEJBdnBzTnh0LWF1elNWLXFYYWF2ZFNGMXl2TTdub3o5eGNRMm5aTXNaNEZ1R3ZtMk9sZ1FyUWh4WjVSMzd1MDNaLWpYTUF0aUVKeXZXOTk0azJqN3A?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPYmhpUDNra3JheE1BTW9nczFwV1d0SmIyWEx5VllqM3lZNVpXN29kdjVsd29PSDBLTWUyaXl2cnYtS3RwZXgyVFhJVV9hYVJTM0doRzU4Nks1Z09sZEIwZWZ5TWh3eFQwNWczUXd1QUR4eHE5M042eWZiUW5DcUdOdEhVbUNCYUhpdU9Kbi00am1HeTR4U0pRTndiOUYwRUVJckdBZ2FYN3FWTmNGUXl6ajFlTEJBdnBzTnh0LWF1elNWLXFYYWF2ZFNGMXl2TTdub3o5eGNRMm5aTXNaNEZ1R3ZtMk9sZ1FyUWh4WjVSMzd1MDNaLWpYTUF0aUVKeXZXOTk0azJqN3A?oc=5",
-      "source": "ici.fr",
+      "id": "ede4f6a9317f42eb66",
+      "title": "Le RSA raboté de 80% si... Le Département du Puy-de-Dôme durcit les sanctions contre les allocataires",
+      "summary": "Le RSA raboté de 80% si... Le Département du Puy-de-Dôme durcit les sanctions contre les allocataires Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMmt6ZFlMeG5kWWttWXpnNnhYWGxaTHQzWm9HNE9yRTlzaTZJSW5zaERRSVUyYzBERlQ1TnJFQkRldXZObDJiU0lGOV8xZ1VybXFzdUlWVHRiS1l2SHhVY242U0o1Y0QxMkZVRHVOdlZOd3ZQQTRiSm8xY0wzSkVCQ2ZzNDlhYnRQZ2o5S0d5bzlCZUtya2htYXZFNnZOeGx1Q3VUbVhOQ2JueldNdDVNemFnd04tVDBVQW9BZmE4YmUzaVdzbGdxU2VBUEl4bURWQndRcHA3bjREeWFCTURKUmhtN0NvQzBXREk1Y1BGWGJOYndqYy0tNDNiZXlCakQ5?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMmt6ZFlMeG5kWWttWXpnNnhYWGxaTHQzWm9HNE9yRTlzaTZJSW5zaERRSVUyYzBERlQ1TnJFQkRldXZObDJiU0lGOV8xZ1VybXFzdUlWVHRiS1l2SHhVY242U0o1Y0QxMkZVRHVOdlZOd3ZQQTRiSm8xY0wzSkVCQ2ZzNDlhYnRQZ2o5S0d5bzlCZUtya2htYXZFNnZOeGx1Q3VUbVhOQ2JueldNdDVNemFnd04tVDBVQW9BZmE4YmUzaVdzbGdxU2VBUEl4bURWQndRcHA3bjREeWFCTURKUmhtN0NvQzBXREk1Y1BGWGJOYndqYy0tNDNiZXlCakQ5?oc=5",
+      "source": "Actu.fr",
       "source_id": "news-clermont",
       "category": "local",
-      "published_at": "2026-12-21T13:50:27Z",
+      "published_at": "2026-12-22T14:30:34Z",
       "image": "",
-      "score": 119.85,
+      "score": 118.14,
       "matched_keywords": [
-        "clermont-ferrand"
+        "puy-de-dôme"
       ],
       "watch_matches": [],
       "paywalled": false,
-      "content_hash": "ca83a948fb0e22765653",
+      "content_hash": "663e5a49a5ff8b8f0544",
       "ai_summary": "",
       "ai_summary_basis": "",
       "ai_summary_at": "",
@@ -1225,63 +1281,7 @@
       "archive_url": "",
       "archive_status": "not_needed",
       "why_for_you": [
-        "mots-clés : clermont-ferrand"
-      ]
-    },
-    {
-      "id": "ecccf5f6b7151ecd3b",
-      "title": "Présidentielle 2027 : David Lisnard marque le pas et s'inclinerait face à Marine Le Pen au second tour, selon un sondage",
-      "summary": "Présidentielle 2027 : David Lisnard marque le pas et s'inclinerait face à Marine Le Pen au second tour, selon un sondage Valeurs actuelles",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZ2xFOURUT1ZWQ3ZmLXhOcUVkMmpfLVBKcFZ3ME83Mk5telA1MDA2YmhaSmJUNlpxMHdwSWZKaG5zdWZpbEpDVFVsdm1hSlpkaWJ6MGJWdk1PUmZrNERJbXZURVJPX3JlM21tZG1jX3dlZDlmTVQyeG12TUxfRWdqRzNoaVpRTk5uM1k2amJtYjN3c3YyYk01dnJSa0dpTzV6SWprZTJobENIUlRWTkxta254eXRZdkplbFhzWmo2ay1LUTdyajNyd3RLNVlXZkl4TmVMMTdTZDdCN3VJdzFiM09VRzBGRWRneEZzanlqbE4?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZ2xFOURUT1ZWQ3ZmLXhOcUVkMmpfLVBKcFZ3ME83Mk5telA1MDA2YmhaSmJUNlpxMHdwSWZKaG5zdWZpbEpDVFVsdm1hSlpkaWJ6MGJWdk1PUmZrNERJbXZURVJPX3JlM21tZG1jX3dlZDlmTVQyeG12TUxfRWdqRzNoaVpRTk5uM1k2amJtYjN3c3YyYk01dnJSa0dpTzV6SWprZTJobENIUlRWTkxta254eXRZdkplbFhzWmo2ay1LUTdyajNyd3RLNVlXZkl4TmVMMTdTZDdCN3VJdzFiM09VRzBGRWRneEZzanlqbE4?oc=5",
-      "source": "Valeurs actuelles",
-      "source_id": "sondages-elections",
-      "category": "sondages",
-      "published_at": "2026-12-17T08:30:48Z",
-      "image": "",
-      "score": 119.58,
-      "matched_keywords": [
-        "sondage"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "ae541cf8ec3df5b86f75",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : sondage"
-      ]
-    },
-    {
-      "id": "e4a90af763c391c560",
-      "title": "EXCLUSIF - Dans notre sondage pour 2027, le match est serré pour la deuxième place",
-      "summary": "EXCLUSIF - Dans notre sondage pour 2027, le match est serré pour la deuxième place Le HuffPost",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNkpVQ0pSSG40ZXktNFBIUTA0MUlRWnpTOTFvYTVYOU5nU1RfQ3NLSTdPMEVEdG1EMmtXbkxicTFRQ3hjTGpDQmMxdTlsemVWenBWejg3dVVCQ2d3bjJ1RWpJUmhzUG5vdkdBak1YVmI5dGd1LW1PdkhfUm1DRnVoUGFxdnhsY0FyaFV1Vmx5VDRDMnRKLWwwWkNzSDhOOXRwUmUyNmwyR0tuN05tOUdrRmFnUmxTdWxhT3VJR2U3aERtSjdKNngwSEp0Q0EtbGJaVXZlcTJPY0NSOFpyVC02eUowU0lVYnJvNjdjQVBjOA?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNkpVQ0pSSG40ZXktNFBIUTA0MUlRWnpTOTFvYTVYOU5nU1RfQ3NLSTdPMEVEdG1EMmtXbkxicTFRQ3hjTGpDQmMxdTlsemVWenBWejg3dVVCQ2d3bjJ1RWpJUmhzUG5vdkdBak1YVmI5dGd1LW1PdkhfUm1DRnVoUGFxdnhsY0FyaFV1Vmx5VDRDMnRKLWwwWkNzSDhOOXRwUmUyNmwyR0tuN05tOUdrRmFnUmxTdWxhT3VJR2U3aERtSjdKNngwSEp0Q0EtbGJaVXZlcTJPY0NSOFpyVC02eUowU0lVYnJvNjdjQVBjOA?oc=5",
-      "source": "Le HuffPost",
-      "source_id": "sondages-elections",
-      "category": "sondages",
-      "published_at": "2026-12-17T04:50:07Z",
-      "image": "",
-      "score": 119.12,
-      "matched_keywords": [
-        "sondage"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "9351249218b1c38bc6f0",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : sondage"
+        "mots-clés : puy-de-dôme"
       ]
     },
     {
@@ -1295,7 +1295,7 @@
       "category": "local",
       "published_at": "2026-12-21T04:22:10Z",
       "image": "",
-      "score": 118.66,
+      "score": 117.87,
       "matched_keywords": [
         "clermont-ferrand"
       ],
@@ -1323,7 +1323,7 @@
       "category": "tech",
       "published_at": "2026-12-22T05:57:55Z",
       "image": "",
-      "score": 117.66,
+      "score": 116.87,
       "matched_keywords": [
         "intelligence artificielle",
         "chatgpt"
@@ -1342,6 +1342,34 @@
       ]
     },
     {
+      "id": "8728c897d7a67814ad",
+      "title": "Présidentielle 2027 : qu'indiquent les sondages ?",
+      "summary": "Présidentielle 2027 : qu'indiquent les sondages ? Touteleurope.eu",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeGFBSEw3QkFmOEQ3RTNQOTBnbUk3NFZybWh1S1VjN05GaXVhMURPa3lGREZlQzFmek5jWUt6bVZ4MmlsSl82NGVkY2RxTk9YQ182S1hJdjJjZUg5a25NTXBaOU01T3pnZ3VfZXFTcEt5Y3pEUnZHLVpfd3pCSF9Nam9jSVRLY3Y3M1k4Zm5CLXhFMlNwbzlTUjFPTzlnT0ROZ0dIWjJGNWFDUQ?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeGFBSEw3QkFmOEQ3RTNQOTBnbUk3NFZybWh1S1VjN05GaXVhMURPa3lGREZlQzFmek5jWUt6bVZ4MmlsSl82NGVkY2RxTk9YQ182S1hJdjJjZUg5a25NTXBaOU01T3pnZ3VfZXFTcEt5Y3pEUnZHLVpfd3pCSF9Nam9jSVRLY3Y3M1k4Zm5CLXhFMlNwbzlTUjFPTzlnT0ROZ0dIWjJGNWFDUQ?oc=5",
+      "source": "Touteleurope.eu",
+      "source_id": "sondages-elections",
+      "category": "sondages",
+      "published_at": "2026-12-16T14:41:40Z",
+      "image": "",
+      "score": 116.56,
+      "matched_keywords": [
+        "sondage"
+      ],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "mots-clés : sondage"
+      ]
+    },
+    {
       "id": "b1c7dbd938fd5d78ec",
       "title": "Savoie : un nouveau site et 140 000 vues inédites de l’état civil",
       "summary": "Savoie : un nouveau site et 140 000 vues inédites de l’état civil La Revue française de Généalogie",
@@ -1352,7 +1380,7 @@
       "category": "genealogie",
       "published_at": "2026-12-22T06:05:00Z",
       "image": "",
-      "score": 117.28,
+      "score": 116.49,
       "matched_keywords": [
         "généalogie",
         "état civil"
@@ -1371,62 +1399,6 @@
       ]
     },
     {
-      "id": "8e239a7ffa3eb7dbcf",
-      "title": "Sondage présidentielle 2027 : David Lisnard battrait Marine Le Pen au second tour selon une enquête d’opinion",
-      "summary": "Sondage présidentielle 2027 : David Lisnard battrait Marine Le Pen au second tour selon une enquête d’opinion Le Parisien",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPQUMxaVJhanN3WngzMUlqR1Y4NFpKUi1TUm1NclpLN1NRMmhVTlpGM1QxdWVjd0JwaVh0S01XckhEcktxR1hXSHVYa1FyMnpFVHlWNV92eS1TTVJ2NjlvY05RZDhOejU3S2g1RlRkd3BlbDdDQmxybTQ1QkZZRnh5a1ZKUzlKbFNISnRMbVN6ZERGcFktVENWR1hVaXNZQmpzMi1hSExUX1VjaS0wbmxmWmdBQkRvSDFTTUkwZVh1ZTY0TXF1MnY0MUlDajU1U0NXbzJKaVZReE9iVWo0ekR1QU8xVkxCM2xwMDZQUTR1YV85d3J1b3ZBQUtyWVpDVTRza0F4SjNSdGxjb25maXE4SWxXYmdXRTQ0VXNCNVEza1RxaUpnNHc?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPQUMxaVJhanN3WngzMUlqR1Y4NFpKUi1TUm1NclpLN1NRMmhVTlpGM1QxdWVjd0JwaVh0S01XckhEcktxR1hXSHVYa1FyMnpFVHlWNV92eS1TTVJ2NjlvY05RZDhOejU3S2g1RlRkd3BlbDdDQmxybTQ1QkZZRnh5a1ZKUzlKbFNISnRMbVN6ZERGcFktVENWR1hVaXNZQmpzMi1hSExUX1VjaS0wbmxmWmdBQkRvSDFTTUkwZVh1ZTY0TXF1MnY0MUlDajU1U0NXbzJKaVZReE9iVWo0ekR1QU8xVkxCM2xwMDZQUTR1YV85d3J1b3ZBQUtyWVpDVTRza0F4SjNSdGxjb25maXE4SWxXYmdXRTQ0VXNCNVEza1RxaUpnNHc?oc=5",
-      "source": "Le Parisien",
-      "source_id": "sondages-elections",
-      "category": "sondages",
-      "published_at": "2026-12-16T13:40:25Z",
-      "image": "",
-      "score": 117.22,
-      "matched_keywords": [
-        "sondage"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "32d0adf51b79120678f0",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : sondage"
-      ]
-    },
-    {
-      "id": "0e3efce63dd719102a",
-      "title": "Le RSA raboté de 80% si... Le Département du Puy-de-Dôme durcit les sanctions contre les allocataires",
-      "summary": "Le RSA raboté de 80% si... Le Département du Puy-de-Dôme durcit les sanctions contre les allocataires Actu.fr",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMmt6ZFlMeG5kWWttWXpnNnhYWGxaTHQzWm9HNE9yRTlzaTZJSW5zaERRSVUyYzBERlQ1TnJFQkRldXZObDJiU0lGOV8xZ1VybXFzdUlWVHRiS1l2SHhVY242U0o1Y0QxMkZVRHVOdlZOd3ZQQTRiSm8xY0wzSkVCQ2ZzNDlhYnRQZ2o5S0d5bzlCZUtya2htYXZFNnZOeGx1Q3VUbVhOQ2JueldNdDVNemFnd04tVDBVQW9BZmE4YmUzaVdzbGdxU2VBUEl4bURWQndRcHA3bjREeWFCTURKUmhtN0NvQzBXREk1Y1BGWGJOYndqYy0tNDNiZXlCakQ5?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMmt6ZFlMeG5kWWttWXpnNnhYWGxaTHQzWm9HNE9yRTlzaTZJSW5zaERRSVUyYzBERlQ1TnJFQkRldXZObDJiU0lGOV8xZ1VybXFzdUlWVHRiS1l2SHhVY242U0o1Y0QxMkZVRHVOdlZOd3ZQQTRiSm8xY0wzSkVCQ2ZzNDlhYnRQZ2o5S0d5bzlCZUtya2htYXZFNnZOeGx1Q3VUbVhOQ2JueldNdDVNemFnd04tVDBVQW9BZmE4YmUzaVdzbGdxU2VBUEl4bURWQndRcHA3bjREeWFCTURKUmhtN0NvQzBXREk1Y1BGWGJOYndqYy0tNDNiZXlCakQ5?oc=5",
-      "source": "Actu.fr",
-      "source_id": "news-puy-de-dome",
-      "category": "local",
-      "published_at": "2026-12-22T14:30:34Z",
-      "image": "",
-      "score": 116.53,
-      "matched_keywords": [
-        "puy-de-dôme"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "663e5a49a5ff8b8f0544",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : puy-de-dôme"
-      ]
-    },
-    {
       "id": "4e120a5d763530ae3e",
       "title": "Puy-de-Dôme : les stations de ski du Sancy ouvrent leurs pistes pour Noël",
       "summary": "Puy-de-Dôme : les stations de ski du Sancy ouvrent leurs pistes pour Noël Radio SCOOP",
@@ -1437,7 +1409,7 @@
       "category": "local",
       "published_at": "2026-12-22T12:06:00Z",
       "image": "",
-      "score": 116.23,
+      "score": 115.44,
       "matched_keywords": [
         "puy-de-dôme"
       ],
@@ -1465,7 +1437,7 @@
       "category": "local",
       "published_at": "2026-12-22T11:56:31Z",
       "image": "",
-      "score": 116.21,
+      "score": 115.42,
       "matched_keywords": [
         "puy-de-dôme"
       ],
@@ -1493,41 +1465,13 @@
       "category": "local",
       "published_at": "2026-12-22T11:02:00Z",
       "image": "",
-      "score": 116.09,
+      "score": 115.31,
       "matched_keywords": [
         "puy-de-dôme"
       ],
       "watch_matches": [],
       "paywalled": false,
       "content_hash": "",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : puy-de-dôme"
-      ]
-    },
-    {
-      "id": "d6a92449233337133b",
-      "title": "Puy-de-Dôme : une grange ravagée par les flammes, près de 40 pompiers mobilisés",
-      "summary": "Puy-de-Dôme : une grange ravagée par les flammes, près de 40 pompiers mobilisés Radio SCOOP",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR0ZhUXhid1NWa1VWYXZ3Y2lxVmVwR2dVS0pwX2FpRnVkeXFvbTNhMVR4RzJyWjk5NXp4UTNjYVFlSTFDSWc1Tlo3c25WOXJZQ0hJdWxZbnNvSnFWZWM3aURnekN3cTlRbVNPd0h0RUh0SG5jcThFOGdXeU1yZU8xMHJNRXRha0ZTZzNROVFDd0xxZnVfS2Z1Ulg4V3c0VGhPMjdwVFI5aXo5VFM2MG9ueEtIVUtmMmM?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR0ZhUXhid1NWa1VWYXZ3Y2lxVmVwR2dVS0pwX2FpRnVkeXFvbTNhMVR4RzJyWjk5NXp4UTNjYVFlSTFDSWc1Tlo3c25WOXJZQ0hJdWxZbnNvSnFWZWM3aURnekN3cTlRbVNPd0h0RUh0SG5jcThFOGdXeU1yZU8xMHJNRXRha0ZTZzNROVFDd0xxZnVfS2Z1Ulg4V3c0VGhPMjdwVFI5aXo5VFM2MG9ueEtIVUtmMmM?oc=5",
-      "source": "Radio SCOOP",
-      "source_id": "news-puy-de-dome",
-      "category": "local",
-      "published_at": "2026-12-22T10:43:00Z",
-      "image": "",
-      "score": 116.05,
-      "matched_keywords": [
-        "puy-de-dôme"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "ded8ecc0632916ce8015",
       "ai_summary": "",
       "ai_summary_basis": "",
       "ai_summary_at": "",
@@ -1549,7 +1493,7 @@
       "category": "local",
       "published_at": "2026-12-22T10:33:21Z",
       "image": "",
-      "score": 116.03,
+      "score": 115.25,
       "matched_keywords": [
         "puy-de-dôme"
       ],
@@ -1577,7 +1521,7 @@
       "category": "local",
       "published_at": "2026-12-22T09:34:09Z",
       "image": "",
-      "score": 115.91,
+      "score": 115.12,
       "matched_keywords": [
         "puy-de-dôme"
       ],
@@ -1595,34 +1539,6 @@
       ]
     },
     {
-      "id": "96e1864a1f25f3999b",
-      "title": "Le président de la Fédération du bâtiment alerte : “Dans le Puy-de-Dôme, nos entreprises résistent, mais jusqu’à quand ?”",
-      "summary": "Le président de la Fédération du bâtiment alerte : “Dans le Puy-de-Dôme, nos entreprises résistent, mais jusqu’à quand ?” La Montagne",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQWExCeE05VUN0cnZHaUpjck8zeEI3S3ZZazM1bnZ3ak1UVW1vR0lJdmhMQlpIUDl6clFCQmlSS2RqTS0xcHgwc3kyLWRNOXZVTXpJNnhuOEhPTFNFaGVKdW5WVl9aU1dXdThNZC1ldEZzYjJOR2pBLXZkSTdObzNMMUROTVBPRVM2RDJNMGRkMUJGbmpqZ0EwNmZWa1h6NFB5bGo4UVZUQVNqY2FtdkdYOGwxUG9Jb1JuNUZEaU1fUVhZRzBBcVpIVElpQU91WDg5YTJsT3gtelIwSjZKOEVJZjFKaS1SQ0hrdU1OQ29kMmQ3YUJEVzVXVV9JYm9DMGh6OS1FUnYxaWphMTZKTnM4?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQWExCeE05VUN0cnZHaUpjck8zeEI3S3ZZazM1bnZ3ak1UVW1vR0lJdmhMQlpIUDl6clFCQmlSS2RqTS0xcHgwc3kyLWRNOXZVTXpJNnhuOEhPTFNFaGVKdW5WVl9aU1dXdThNZC1ldEZzYjJOR2pBLXZkSTdObzNMMUROTVBPRVM2RDJNMGRkMUJGbmpqZ0EwNmZWa1h6NFB5bGo4UVZUQVNqY2FtdkdYOGwxUG9Jb1JuNUZEaU1fUVhZRzBBcVpIVElpQU91WDg5YTJsT3gtelIwSjZKOEVJZjFKaS1SQ0hrdU1OQ29kMmQ3YUJEVzVXVV9JYm9DMGh6OS1FUnYxaWphMTZKTnM4?oc=5",
-      "source": "La Montagne",
-      "source_id": "news-puy-de-dome",
-      "category": "local",
-      "published_at": "2026-12-22T04:33:00Z",
-      "image": "",
-      "score": 115.28,
-      "matched_keywords": [
-        "puy-de-dôme"
-      ],
-      "watch_matches": [],
-      "paywalled": true,
-      "content_hash": "62d38b575e702843a0d4",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "https://archive.is/https://news.google.com/rss/articles/CBMijwJBVV95cUxQWExCeE05VUN0cnZHaUpjck8zeEI3S3ZZazM1bnZ3ak1UVW1vR0lJdmhMQlpIUDl6clFCQmlSS2RqTS0xcHgwc3kyLWRNOXZVTXpJNnhuOEhPTFNFaGVKdW5WVl9aU1dXdThNZC1ldEZzYjJOR2pBLXZkSTdObzNMMUROTVBPRVM2RDJNMGRkMUJGbmpqZ0EwNmZWa1h6NFB5bGo4UVZUQVNqY2FtdkdYOGwxUG9Jb1JuNUZEaU1fUVhZRzBBcVpIVElpQU91WDg5YTJsT3gtelIwSjZKOEVJZjFKaS1SQ0hrdU1OQ29kMmQ3YUJEVzVXVV9JYm9DMGh6OS1FUnYxaWphMTZKTnM4?oc=5",
-      "archive_status": "found",
-      "why_for_you": [
-        "mots-clés : puy-de-dôme"
-      ]
-    },
-    {
       "id": "797e9e05f96a559f0a",
       "title": "Ateliers du généalogiste aux Archives de la Vendée (agenda)",
       "summary": "Ateliers du généalogiste aux Archives de la Vendée (agenda) La Revue française de Généalogie",
@@ -1633,7 +1549,7 @@
       "category": "genealogie",
       "published_at": "2026-12-21T13:56:07Z",
       "image": "",
-      "score": 115.26,
+      "score": 114.47,
       "matched_keywords": [
         "généalogie",
         "archives"
@@ -1662,7 +1578,7 @@
       "category": "genealogie",
       "published_at": "2026-12-21T12:44:02Z",
       "image": "",
-      "score": 115.11,
+      "score": 114.32,
       "matched_keywords": [
         "état civil",
         "ina"
@@ -1681,6 +1597,34 @@
       ]
     },
     {
+      "id": "ebf0e27c575b50c255",
+      "title": "Dans le Puy-de-Dôme, une année politique marquée par le virage à droite des municipales",
+      "summary": "Dans le Puy-de-Dôme, une année politique marquée par le virage à droite des municipales La Montagne",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdzhFOG1mU1RqOGZHWGpNTWR4N1JEZk9aazFLMjVQdjgtdWtCU21pLVktQzNaaE5GdFByejRpZ3llbzl1clVPbW5LU0lRRkl3X1pWbDFUUGV6SWVMZ3cxZldjeXJ4ZUdHZ0pxb0FqTk40ZXdETjRBNVp3eXRKc2RvbFd6cXdvWURaWlNGUDVQel9rMHc5QzQ2UGdONjlhMnZid0Myc3lTOUxKak1oVUlFOTBOVDJOby0tY0toOVl2S2ZNWXhhUmZzQjc1UVMySXpDNzJURjRjREtUTmhsMmdSYy10MlNhVU9tMFA2MQ?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdzhFOG1mU1RqOGZHWGpNTWR4N1JEZk9aazFLMjVQdjgtdWtCU21pLVktQzNaaE5GdFByejRpZ3llbzl1clVPbW5LU0lRRkl3X1pWbDFUUGV6SWVMZ3cxZldjeXJ4ZUdHZ0pxb0FqTk40ZXdETjRBNVp3eXRKc2RvbFd6cXdvWURaWlNGUDVQel9rMHc5QzQ2UGdONjlhMnZid0Myc3lTOUxKak1oVUlFOTBOVDJOby0tY0toOVl2S2ZNWXhhUmZzQjc1UVMySXpDNzJURjRjREtUTmhsMmdSYy10MlNhVU9tMFA2MQ?oc=5",
+      "source": "La Montagne",
+      "source_id": "news-clermont",
+      "category": "local",
+      "published_at": "2026-12-21T05:35:00Z",
+      "image": "",
+      "score": 114.03,
+      "matched_keywords": [
+        "puy-de-dôme"
+      ],
+      "watch_matches": [],
+      "paywalled": true,
+      "content_hash": "2cbb4cddbbf904ce66a2",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "https://archive.is/https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdzhFOG1mU1RqOGZHWGpNTWR4N1JEZk9aazFLMjVQdjgtdWtCU21pLVktQzNaaE5GdFByejRpZ3llbzl1clVPbW5LU0lRRkl3X1pWbDFUUGV6SWVMZ3cxZldjeXJ4ZUdHZ0pxb0FqTk40ZXdETjRBNVp3eXRKc2RvbFd6cXdvWURaWlNGUDVQel9rMHc5QzQ2UGdONjlhMnZid0Myc3lTOUxKak1oVUlFOTBOVDJOby0tY0toOVl2S2ZNWXhhUmZzQjc1UVMySXpDNzJURjRjREtUTmhsMmdSYy10MlNhVU9tMFA2MQ?oc=5",
+      "archive_status": "found",
+      "why_for_you": [
+        "mots-clés : puy-de-dôme"
+      ]
+    },
+    {
       "id": "d5a12f371fa639d832",
       "title": "«La France nous méprise» : dans les sondages, les Français d’outre-mer… n’existent pas",
       "summary": "«La France nous méprise» : dans les sondages, les Français d’outre-mer… n’existent pas Vert Le média",
@@ -1691,7 +1635,7 @@
       "category": "sondages",
       "published_at": "2026-12-14T08:00:00Z",
       "image": "",
-      "score": 111.12,
+      "score": 110.33,
       "matched_keywords": [
         "sondage"
       ],
@@ -1719,7 +1663,7 @@
       "category": "politique",
       "published_at": "2026-12-22T08:24:35Z",
       "image": "",
-      "score": 110.97,
+      "score": 110.18,
       "matched_keywords": [
         "audiovisuel"
       ],
@@ -1747,7 +1691,7 @@
       "category": "sondages",
       "published_at": "2026-12-14T08:00:00Z",
       "image": "",
-      "score": 110.52,
+      "score": 109.73,
       "matched_keywords": [
         "sondage"
       ],
@@ -1775,7 +1719,7 @@
       "category": "politique",
       "published_at": "2026-12-16T14:29:00Z",
       "image": "",
-      "score": 109.33,
+      "score": 108.54,
       "matched_keywords": [
         "assemblée nationale"
       ],
@@ -1803,7 +1747,7 @@
       "category": "politique",
       "published_at": "2026-12-15T07:09:24Z",
       "image": "",
-      "score": 105.41,
+      "score": 104.62,
       "matched_keywords": [
         "assemblée nationale"
       ],
@@ -1821,6 +1765,146 @@
       ]
     },
     {
+      "id": "a8c92f394897fc496c",
+      "title": "Les entreprises d’intelligence artificielle cherchent à influencer les règles américaines avant que les démocrates ne prennent le contrôle du Congrès",
+      "summary": "Les entreprises d’intelligence artificielle cherchent à influencer les règles américaines avant que les démocrates ne prennent le contrôle du Congrès Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOOG82Rl9NaVQxb1NiZ2tteTVUMmZVX1JlejRNUlNMVG52b2dPMmtUVTJSeWlmZGIwQXlVaDVjSkZnOTAyMldTRjI1WmtIR2tZOHJJZE9jZkQySDgwem04WnlCeEdTRDVaN3ZQUzNtakxJWE1jYlM1dEpObE1rSHl4RllHXzRLOEdsUUdtaVNKeF80QVlKNFJqbGl1QkpuN3I1RUUydnB1eU9xQ1hlZkttOWQtU3ZKYktBQVk4Wk92QW5nRzZFMktFRnhFeXRCZDQ0djc0SWF4eXVMTURhZGhUMkc1aEltV2RTeTJEX1VYYzE?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOOG82Rl9NaVQxb1NiZ2tteTVUMmZVX1JlejRNUlNMVG52b2dPMmtUVTJSeWlmZGIwQXlVaDVjSkZnOTAyMldTRjI1WmtIR2tZOHJJZE9jZkQySDgwem04WnlCeEdTRDVaN3ZQUzNtakxJWE1jYlM1dEpObE1rSHl4RllHXzRLOEdsUUdtaVNKeF80QVlKNFJqbGl1QkpuN3I1RUUydnB1eU9xQ1hlZkttOWQtU3ZKYktBQVk4Wk92QW5nRzZFMktFRnhFeXRCZDQ0djc0SWF4eXVMTURhZGhUMkc1aEltV2RTeTJEX1VYYzE?oc=5",
+      "source": "Zonebourse Suisse",
+      "source_id": "news-tech-ai",
+      "category": "tech",
+      "published_at": "2026-12-22T18:10:27Z",
+      "image": "",
+      "score": 102.4,
+      "matched_keywords": [
+        "intelligence artificielle"
+      ],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "246df50ed4c8428afe30",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "mots-clés : intelligence artificielle"
+      ]
+    },
+    {
+      "id": "1e118ccda4714d9e59",
+      "title": "Un danger pour l'humanité : voici le scénario qu'Anthropic redoute et qui le pousse à freiner son intelligence artificielle",
+      "summary": "Un danger pour l'humanité : voici le scénario qu'Anthropic redoute et qui le pousse à freiner son intelligence artificielle Presse-citron",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYllnZ3dTbUNjd1FCR0p4Zmh6ZlFaTmVJdFpjaVJFc19JSVExdWVzREFpVkx0RmxiUjhhSzVpbnNJVVBOcmV5ZEd4Y1RESDF5N3pUdndnQ3I4YWpvc2ZwcUV0MDduSnRSSS05akdZRHdpWEowT3hOdWwxS29BdjFIVXhoMlRjN01rUTYxcTJWSF9OX2xp?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYllnZ3dTbUNjd1FCR0p4Zmh6ZlFaTmVJdFpjaVJFc19JSVExdWVzREFpVkx0RmxiUjhhSzVpbnNJVVBOcmV5ZEd4Y1RESDF5N3pUdndnQ3I4YWpvc2ZwcUV0MDduSnRSSS05akdZRHdpWEowT3hOdWwxS29BdjFIVXhoMlRjN01rUTYxcTJWSF9OX2xp?oc=5",
+      "source": "Presse-citron",
+      "source_id": "news-tech-ai",
+      "category": "tech",
+      "published_at": "2026-12-22T18:00:15Z",
+      "image": "",
+      "score": 102.38,
+      "matched_keywords": [
+        "intelligence artificielle"
+      ],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "04f526b5754af24c8498",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "mots-clés : intelligence artificielle"
+      ]
+    },
+    {
+      "id": "4dff031ac976962bf2",
+      "title": "Bertille Bayart : « Intelligence artificielle, le grand racket a commencé »",
+      "summary": "Bertille Bayart : « Intelligence artificielle, le grand racket a commencé » Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOem1kb3dMbVRqX3hPWEdZbUEwejdFZ18wc3R2aWF2cVFjRzJ4Mk5DdENTcGsxTV9STUJRMnRaZzhpeklscWNDYlVzZUhzOFo5aE1OTHUteGhKQ1M3VTU4dVRyWGNMbHlmQ0gtOWJRS1NGRXF0OV96ZC1nc2ZRMUF4SEdPNk5QUF9PNnZFdDh6VVlnbW1XaGUzcXZ2TGlTek9nN2R5UHFWZE0yVDVseU1fa3JxX3c?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOem1kb3dMbVRqX3hPWEdZbUEwejdFZ18wc3R2aWF2cVFjRzJ4Mk5DdENTcGsxTV9STUJRMnRaZzhpeklscWNDYlVzZUhzOFo5aE1OTHUteGhKQ1M3VTU4dVRyWGNMbHlmQ0gtOWJRS1NGRXF0OV96ZC1nc2ZRMUF4SEdPNk5QUF9PNnZFdDh6VVlnbW1XaGUzcXZ2TGlTek9nN2R5UHFWZE0yVDVseU1fa3JxX3c?oc=5",
+      "source": "Le Figaro",
+      "source_id": "news-tech-ai",
+      "category": "tech",
+      "published_at": "2026-12-22T17:39:35Z",
+      "image": "",
+      "score": 102.34,
+      "matched_keywords": [
+        "intelligence artificielle"
+      ],
+      "watch_matches": [],
+      "paywalled": true,
+      "content_hash": "",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "https://archive.is/https://news.google.com/rss/articles/CBMitAFBVV95cUxOem1kb3dMbVRqX3hPWEdZbUEwejdFZ18wc3R2aWF2cVFjRzJ4Mk5DdENTcGsxTV9STUJRMnRaZzhpeklscWNDYlVzZUhzOFo5aE1OTHUteGhKQ1M3VTU4dVRyWGNMbHlmQ0gtOWJRS1NGRXF0OV96ZC1nc2ZRMUF4SEdPNk5QUF9PNnZFdDh6VVlnbW1XaGUzcXZ2TGlTek9nN2R5UHFWZE0yVDVseU1fa3JxX3c?oc=5",
+      "archive_status": "found",
+      "why_for_you": [
+        "mots-clés : intelligence artificielle"
+      ]
+    },
+    {
+      "id": "554d097ee944b4e281",
+      "title": "L’intelligence artificielle s’expose au Bourget",
+      "summary": "L’intelligence artificielle s’expose au Bourget Sciences et Avenir",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMS1abk5vNkR3TzZ0Qll1cDg3TVJSanh5clNuMHlYdEY2OXFFYXlVSWZiUUhzVk9ldHVnYmh0SGxySzR3VXBSWk8zRnU3ZFUtTk1nXy11a3lMVlg5VlN5cElqVFBXR3phZDNiS0g4U1JwUXJqbmhCWFc0UjhDbnVMSHNfVGNTemJnV3k4MUVhMDNlMWUyUkkxNDBreGozLUQyOFduQ0Y3MW5nSVZM?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMS1abk5vNkR3TzZ0Qll1cDg3TVJSanh5clNuMHlYdEY2OXFFYXlVSWZiUUhzVk9ldHVnYmh0SGxySzR3VXBSWk8zRnU3ZFUtTk1nXy11a3lMVlg5VlN5cElqVFBXR3phZDNiS0g4U1JwUXJqbmhCWFc0UjhDbnVMSHNfVGNTemJnV3k4MUVhMDNlMWUyUkkxNDBreGozLUQyOFduQ0Y3MW5nSVZM?oc=5",
+      "source": "Sciences et Avenir",
+      "source_id": "news-tech-ai",
+      "category": "tech",
+      "published_at": "2026-12-22T16:55:30Z",
+      "image": "",
+      "score": 102.24,
+      "matched_keywords": [
+        "intelligence artificielle"
+      ],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "mots-clés : intelligence artificielle"
+      ]
+    },
+    {
+      "id": "0b2ab468846f761066",
+      "title": "Intelligence artificielle, puces électroniques… Comment la guerre entre Washington et Pékin menace les intérêts européens",
+      "summary": "Intelligence artificielle, puces électroniques… Comment la guerre entre Washington et Pékin menace les intérêts européens franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQdktLYnMzUGNjaVpHU2VUV1M5aGhjVlp2dEJVYmZFYXg0NkRqY1F1ZmRBdFdESXpnMlIyRmtncV9EZzNGWHhHcXR3OTFtSjU5ZDc4RFFLbEh0NjFibzR0UFg3c2ZoWVVUQkkySWNzc2FCM1NGVDkxZDlFMExmLVR2N0dUSmVsZWFzVDU3bVd6aXJzMGo3UC1tUmdJX0xYUkdxaEc1NDRBNHBKQ0FoMDE3d2hpdmY5dF9ac0hrRmt6RkFMNEN3eVNxdk5lQVY4aEJydDZsVzhYMjZsczl6b1BENjZVSGE4MWN6TXhsYXV2ODJpaEZ4RVBZOUNpNll3c1ZMMGJ1MVVibkEtV1NpYjlySTMxaGRvOWpvQWxnQ0hn?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQdktLYnMzUGNjaVpHU2VUV1M5aGhjVlp2dEJVYmZFYXg0NkRqY1F1ZmRBdFdESXpnMlIyRmtncV9EZzNGWHhHcXR3OTFtSjU5ZDc4RFFLbEh0NjFibzR0UFg3c2ZoWVVUQkkySWNzc2FCM1NGVDkxZDlFMExmLVR2N0dUSmVsZWFzVDU3bVd6aXJzMGo3UC1tUmdJX0xYUkdxaEc1NDRBNHBKQ0FoMDE3d2hpdmY5dF9ac0hrRmt6RkFMNEN3eVNxdk5lQVY4aEJydDZsVzhYMjZsczl6b1BENjZVSGE4MWN6TXhsYXV2ODJpaEZ4RVBZOUNpNll3c1ZMMGJ1MVVibkEtV1NpYjlySTMxaGRvOWpvQWxnQ0hn?oc=5",
+      "source": "franceinfo",
+      "source_id": "news-tech-ai",
+      "category": "tech",
+      "published_at": "2026-12-22T16:41:33Z",
+      "image": "",
+      "score": 102.21,
+      "matched_keywords": [
+        "intelligence artificielle"
+      ],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "c3e933ab1c924d8ec96d",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "mots-clés : intelligence artificielle"
+      ]
+    },
+    {
       "id": "9b1034be8030700a6e",
       "title": "L’Intelligence Artificielle omniprésente sur le marché de Noël",
       "summary": "L’Intelligence Artificielle omniprésente sur le marché de Noël Moselle TV",
@@ -1831,7 +1915,35 @@
       "category": "tech",
       "published_at": "2026-12-22T16:11:52Z",
       "image": "",
-      "score": 102.94,
+      "score": 102.15,
+      "matched_keywords": [
+        "intelligence artificielle"
+      ],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "mots-clés : intelligence artificielle"
+      ]
+    },
+    {
+      "id": "e66b1b275e8be5d3bf",
+      "title": "Peluche dotée d’intelligence artificielle, le jouet qui inquiète",
+      "summary": "Peluche dotée d’intelligence artificielle, le jouet qui inquiète Tout Bayard Jeunesse",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmduWk9qdE5NX3BfbzA0RHA4STZiNWxYdndzUzJNZTRyYVF6Tzc5N3dWaG5uV2dWUWRrejdFdmdlR1RjRURnaG8xX0pkOE1JeFFtb2x0VXdvRHZKQS1FejN3VXZzcV9XT0tyd0d2a2d1c1pxVGRCTnJVeVctQlpZTzFCeVlxVndnQTB2eEpmSE1zRUJyLU1uMUdpWnV2aHlL?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmduWk9qdE5NX3BfbzA0RHA4STZiNWxYdndzUzJNZTRyYVF6Tzc5N3dWaG5uV2dWUWRrejdFdmdlR1RjRURnaG8xX0pkOE1JeFFtb2x0VXdvRHZKQS1FejN3VXZzcV9XT0tyd0d2a2d1c1pxVGRCTnJVeVctQlpZTzFCeVlxVndnQTB2eEpmSE1zRUJyLU1uMUdpWnV2aHlL?oc=5",
+      "source": "Tout Bayard Jeunesse",
+      "source_id": "news-tech-ai",
+      "category": "tech",
+      "published_at": "2026-12-22T15:37:04Z",
+      "image": "",
+      "score": 102.08,
       "matched_keywords": [
         "intelligence artificielle"
       ],
@@ -1859,7 +1971,7 @@
       "category": "tech",
       "published_at": "2026-12-22T15:26:00Z",
       "image": "",
-      "score": 102.84,
+      "score": 102.06,
       "matched_keywords": [
         "intelligence artificielle"
       ],
@@ -1877,31 +1989,31 @@
       ]
     },
     {
-      "id": "3df56a0f1e4838408e",
-      "title": "DeepMind de Google affirme qu’un agent d’intelligence artificielle (IA) réduit presque trois fois les injections de prompts",
-      "summary": "DeepMind de Google affirme qu’un agent d’intelligence artificielle (IA) réduit presque trois fois les injections de prompts Zonebourse Suisse",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaUVBTHFCU1FCaWYyU0s3Y3Vtc3hyRC05eVJfSEExUWtBcEpaMHJfNjZJTTR0bmxaRE1xd0tldmg2Z1l2ODRwV1BCRUNheW1JUjUtc1A1NnVESWF5bU84Yk1fdndLSHVNWU1mSzRDRllHZkFRS3JGaHI5c3NkSlZiVjBmQ2R0bGFYT3lKWjRYczV0MVpPZEh4YXJBTlVyVW1Cc2UtR2l3WDF2QlJnMGl5MWtyX2NXSXh4TEdkNHBZdWdoc0NBbGdveWJsdVVJUDhvVzdiMkdPLUt4azJSNE91WFhZVThCV0dqblkwMw?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaUVBTHFCU1FCaWYyU0s3Y3Vtc3hyRC05eVJfSEExUWtBcEpaMHJfNjZJTTR0bmxaRE1xd0tldmg2Z1l2ODRwV1BCRUNheW1JUjUtc1A1NnVESWF5bU84Yk1fdndLSHVNWU1mSzRDRllHZkFRS3JGaHI5c3NkSlZiVjBmQ2R0bGFYT3lKWjRYczV0MVpPZEh4YXJBTlVyVW1Cc2UtR2l3WDF2QlJnMGl5MWtyX2NXSXh4TEdkNHBZdWdoc0NBbGdveWJsdVVJUDhvVzdiMkdPLUt4azJSNE91WFhZVThCV0dqblkwMw?oc=5",
-      "source": "Zonebourse Suisse",
+      "id": "c4b8a4bde1efbb1e0b",
+      "title": "OpenAI leur demande d’améliorer des puces : ses IA organisent un mariage et créent leur propre « fille »",
+      "summary": "OpenAI leur demande d’améliorer des puces : ses IA organisent un mariage et créent leur propre « fille » Futura, le média qui explore le monde",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU0VnN0hpM3IwaFc0dGxOM2ZnZ2tfWF91MzlJMkhlM2xyaldlUk1WMV9oaE5lUVNMRmRHMjBiQWRQRWRWNlJvdDFJUEE2N1gza3BGdVlQMkFJQm1adVAyQ0Q2dDBBV2dSanAxT2R0YVhOb2NJamRvSHRmdHBvQXh6ZnlZdDY4Q1BFVlhfUGpGaEF3aXhZaEpYRWxmVGROcHR6VFFZUFNXT01Ob2VBcEg4ek5nLTd4RllaRTVSaGlYaGIyeFFWZnlzbi00UXdaS1M2QXVvS2xkSXBrU2V6YVE?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU0VnN0hpM3IwaFc0dGxOM2ZnZ2tfWF91MzlJMkhlM2xyaldlUk1WMV9oaE5lUVNMRmRHMjBiQWRQRWRWNlJvdDFJUEE2N1gza3BGdVlQMkFJQm1adVAyQ0Q2dDBBV2dSanAxT2R0YVhOb2NJamRvSHRmdHBvQXh6ZnlZdDY4Q1BFVlhfUGpGaEF3aXhZaEpYRWxmVGROcHR6VFFZUFNXT01Ob2VBcEg4ek5nLTd4RllaRTVSaGlYaGIyeFFWZnlzbi00UXdaS1M2QXVvS2xkSXBrU2V6YVE?oc=5",
+      "source": "Futura, le média qui explore le monde",
       "source_id": "news-tech-ai",
       "category": "tech",
-      "published_at": "2026-12-22T15:15:17Z",
+      "published_at": "2026-12-22T15:01:00Z",
       "image": "",
-      "score": 102.82,
+      "score": 102.0,
       "matched_keywords": [
-        "intelligence artificielle"
+        "openai"
       ],
       "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "3321366900d5a7ff9be8",
+      "paywalled": true,
+      "content_hash": "64b502f5cafdc397dff7",
       "ai_summary": "",
       "ai_summary_basis": "",
       "ai_summary_at": "",
       "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
+      "archive_url": "https://archive.is/https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU0VnN0hpM3IwaFc0dGxOM2ZnZ2tfWF91MzlJMkhlM2xyaldlUk1WMV9oaE5lUVNMRmRHMjBiQWRQRWRWNlJvdDFJUEE2N1gza3BGdVlQMkFJQm1adVAyQ0Q2dDBBV2dSanAxT2R0YVhOb2NJamRvSHRmdHBvQXh6ZnlZdDY4Q1BFVlhfUGpGaEF3aXhZaEpYRWxmVGROcHR6VFFZUFNXT01Ob2VBcEg4ek5nLTd4RllaRTVSaGlYaGIyeFFWZnlzbi00UXdaS1M2QXVvS2xkSXBrU2V6YVE?oc=5",
+      "archive_status": "found",
       "why_for_you": [
-        "mots-clés : intelligence artificielle"
+        "mots-clés : openai"
       ]
     },
     {
@@ -1915,7 +2027,7 @@
       "category": "politique",
       "published_at": "2026-12-14T08:00:00Z",
       "image": "",
-      "score": 102.52,
+      "score": 101.73,
       "matched_keywords": [
         "assemblée nationale"
       ],
@@ -1933,90 +2045,6 @@
       ]
     },
     {
-      "id": "1bfe747aeb2ab0eca3",
-      "title": "L'OCDE cite Iberdrola comme exemple d'application de l'intelligence artificielle",
-      "summary": "L'OCDE cite Iberdrola comme exemple d'application de l'intelligence artificielle Atalayar",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQV2hnbF8wRy1oVjJlTm54MnAtRzBrUXFGRVBneU9LT2Jod1M5ZndCQjNoQ3lUaWtsT01IOXFSUmxyX0xqcUhyOGJKOURZZ1ByaE16cWs4U3g3WkRHVllPT3RKVWNOOWhMZWVkbmhCMVB2MndLbDVlekxDMzJJVG5tTVU3V2h3WHloSTQ2OFpDY0xqZkV4Nk9IOW5WZS03N1F4Z3kxRHJOekxIODV0QWhtWko0SVJDWW1TdE9DbElCS1QwRC1NOTRyNE9YM25nLWhJMDFZV21lejEycm1RYlh1cmNlY2h1UmFMYTNRclhndVp5YnRC?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQV2hnbF8wRy1oVjJlTm54MnAtRzBrUXFGRVBneU9LT2Jod1M5ZndCQjNoQ3lUaWtsT01IOXFSUmxyX0xqcUhyOGJKOURZZ1ByaE16cWs4U3g3WkRHVllPT3RKVWNOOWhMZWVkbmhCMVB2MndLbDVlekxDMzJJVG5tTVU3V2h3WHloSTQ2OFpDY0xqZkV4Nk9IOW5WZS03N1F4Z3kxRHJOekxIODV0QWhtWko0SVJDWW1TdE9DbElCS1QwRC1NOTRyNE9YM25nLWhJMDFZV21lejEycm1RYlh1cmNlY2h1UmFMYTNRclhndVp5YnRC?oc=5",
-      "source": "Atalayar",
-      "source_id": "news-tech-ai",
-      "category": "tech",
-      "published_at": "2026-12-22T12:30:00Z",
-      "image": "",
-      "score": 102.48,
-      "matched_keywords": [
-        "intelligence artificielle"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : intelligence artificielle"
-      ]
-    },
-    {
-      "id": "2944174fb66567d987",
-      "title": "Conseil Municipal du 21 décembre 2026 : Intelligence Artificielle, simplification administrative et participation citoyenne",
-      "summary": "Conseil Municipal du 21 décembre 2026 : Intelligence Artificielle, simplification administrative et participation citoyenne Ville de Saint-Raphaël",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOa3FyemhKcDZCR3k0YmtKVzJaeVZzRkE3ckoxaGQ4WVhheUQ3TDFTazFEVDVaQ25zNl8weVNQeDl3eFk4QUJJcWMyRE5uRzlTMG5HZXNJeXROeHJRdjNoVjBCbTdUVXhhaEhUbUt6eDhkY0JidS1FeDdQSWVON0YyU2hVeElNVVVSRjVDOHZuUEl6SkVGcHhMdHJRM0o5WWw4RjF1bHRtQVNMby1FakdQUHBYTU5TNE11ZUtHY0VZVnAtNUJBclpPX1A4X0RTUlNxUVRzTWpwMWtlWTVxd2c?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOa3FyemhKcDZCR3k0YmtKVzJaeVZzRkE3ckoxaGQ4WVhheUQ3TDFTazFEVDVaQ25zNl8weVNQeDl3eFk4QUJJcWMyRE5uRzlTMG5HZXNJeXROeHJRdjNoVjBCbTdUVXhhaEhUbUt6eDhkY0JidS1FeDdQSWVON0YyU2hVeElNVVVSRjVDOHZuUEl6SkVGcHhMdHJRM0o5WWw4RjF1bHRtQVNMby1FakdQUHBYTU5TNE11ZUtHY0VZVnAtNUJBclpPX1A4X0RTUlNxUVRzTWpwMWtlWTVxd2c?oc=5",
-      "source": "Ville de Saint-Raphaël",
-      "source_id": "news-tech-ai",
-      "category": "tech",
-      "published_at": "2026-12-22T11:09:34Z",
-      "image": "",
-      "score": 102.31,
-      "matched_keywords": [
-        "intelligence artificielle"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "d6529fe232df439c1e8c",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : intelligence artificielle"
-      ]
-    },
-    {
-      "id": "a64a9a94123951f920",
-      "title": "À Gèze, l’intelligence artificielle prend racine dans les quartiers Nord",
-      "summary": "À Gèze, l’intelligence artificielle prend racine dans les quartiers Nord Le Méridional",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeTJ2bWV0QmNDN1ZVMGVlbkVYSjlrQ1ptdTN2V3dyel91R2hvUl9hdGJCMDlTZTY1c3BENlljekZUbVZEUnBYbkdkZGVOeDNZS1MzcHZ0LUpYVW1QVXVhY2VUWUhCVTR1d0lJRE12RHZJeEJESUQ0b3BpM0F0R3l1Vk5QTjRadWlxMDNXS3c0OHZuQ2FXSlhTT2xHclVISzhjeWx6QU12YmhXZVBwdGFRNHpZT3Y?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeTJ2bWV0QmNDN1ZVMGVlbkVYSjlrQ1ptdTN2V3dyel91R2hvUl9hdGJCMDlTZTY1c3BENlljekZUbVZEUnBYbkdkZGVOeDNZS1MzcHZ0LUpYVW1QVXVhY2VUWUhCVTR1d0lJRE12RHZJeEJESUQ0b3BpM0F0R3l1Vk5QTjRadWlxMDNXS3c0OHZuQ2FXSlhTT2xHclVISzhjeWx6QU12YmhXZVBwdGFRNHpZT3Y?oc=5",
-      "source": "Le Méridional",
-      "source_id": "news-tech-ai",
-      "category": "tech",
-      "published_at": "2026-12-22T10:58:05Z",
-      "image": "",
-      "score": 102.29,
-      "matched_keywords": [
-        "intelligence artificielle"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : intelligence artificielle"
-      ]
-    },
-    {
       "id": "9c7b2147ec5aff979e",
       "title": "A Grenoble, l’université développe un outil d’intelligence artificielle pour aider les juges",
       "summary": "A Grenoble, l’université développe un outil d’intelligence artificielle pour aider les juges Le Monde.fr",
@@ -2027,7 +2055,7 @@
       "category": "tech",
       "published_at": "2026-12-22T10:00:01Z",
       "image": "",
-      "score": 102.17,
+      "score": 101.38,
       "matched_keywords": [
         "intelligence artificielle"
       ],
@@ -2045,62 +2073,6 @@
       ]
     },
     {
-      "id": "1f98ac0a3f8ea6dbc5",
-      "title": "SAP va racheter le spécialiste de la planification par l’intelligence artificielle Pigment",
-      "summary": "SAP va racheter le spécialiste de la planification par l’intelligence artificielle Pigment Zonebourse",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVzRIV1dDMWdXOUJxUnZEMzhEaXgxVFFaRE5nUzZwbVF1VDJGYVlacm1fSDVZMWJUM0kzNTZtSDhWMlRxbjhMelFBLTYya3VYTkl0dlpoOHdjZW9fYkJBbFZKLWNKeHdHdUJxX0tEQ0RWdExybzQzcU9uWkRydU9DeHo1RmYxb24zcEJVRnRwNG11NFFIYzFlOFRWSkUtdU9YR3BwMXhVVHA4WW1Xczh2SUN2aXo4MFRlOXFlT09CMUlaNTQwcDM1cHJDc3ptVXhMN0pwcHFYOWVWcVJMbUV3eWZYZ2ZiZ00?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVzRIV1dDMWdXOUJxUnZEMzhEaXgxVFFaRE5nUzZwbVF1VDJGYVlacm1fSDVZMWJUM0kzNTZtSDhWMlRxbjhMelFBLTYya3VYTkl0dlpoOHdjZW9fYkJBbFZKLWNKeHdHdUJxX0tEQ0RWdExybzQzcU9uWkRydU9DeHo1RmYxb24zcEJVRnRwNG11NFFIYzFlOFRWSkUtdU9YR3BwMXhVVHA4WW1Xczh2SUN2aXo4MFRlOXFlT09CMUlaNTQwcDM1cHJDc3ptVXhMN0pwcHFYOWVWcVJMbUV3eWZYZ2ZiZ00?oc=5",
-      "source": "Zonebourse",
-      "source_id": "news-tech-ai",
-      "category": "tech",
-      "published_at": "2026-12-22T09:49:24Z",
-      "image": "",
-      "score": 102.14,
-      "matched_keywords": [
-        "intelligence artificielle"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "a7a8cea52a5a51e9fdfc",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : intelligence artificielle"
-      ]
-    },
-    {
-      "id": "0b8cce48fc8d151ad7",
-      "title": "Sixt mise sur l’intelligence artificielle pour sa nouvelle campagne de Noël",
-      "summary": "Sixt mise sur l’intelligence artificielle pour sa nouvelle campagne de Noël Auto Infos",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRkNPaWZyQ2w4UFNPSWFaU19Vd0FsZVl6X3huZERUOWJjN0NFS3plYkEwZTNhcWp5eEZRVGxvd2VQSS1SSHIzeUNZRk1zNHpjdktVTUtqM3FQOUxJaURJSEtrWnI0aWt6QmVZeUpRQlF2Y3lhSmVmc1NkSFlkSTZDalhBcTFnbUlnNGdscWpZREhQcjN2TzVtV0R1eVRwZURDaWxReDdpaDRkSUJFNm5hcWpuTHJ4dmc?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRkNPaWZyQ2w4UFNPSWFaU19Vd0FsZVl6X3huZERUOWJjN0NFS3plYkEwZTNhcWp5eEZRVGxvd2VQSS1SSHIzeUNZRk1zNHpjdktVTUtqM3FQOUxJaURJSEtrWnI0aWt6QmVZeUpRQlF2Y3lhSmVmc1NkSFlkSTZDalhBcTFnbUlnNGdscWpZREhQcjN2TzVtV0R1eVRwZURDaWxReDdpaDRkSUJFNm5hcWpuTHJ4dmc?oc=5",
-      "source": "Auto Infos",
-      "source_id": "news-tech-ai",
-      "category": "tech",
-      "published_at": "2026-12-22T08:40:00Z",
-      "image": "",
-      "score": 102.0,
-      "matched_keywords": [
-        "intelligence artificielle"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : intelligence artificielle"
-      ]
-    },
-    {
       "id": "6880a3db7b2cace3ba",
       "title": "« Nous lui demandons de devenir nous » : OpenAI a dû arrêter des IA qui avaient commencé à former une famille",
       "summary": "« Nous lui demandons de devenir nous » : OpenAI a dû arrêter des IA qui avaient commencé à former une famille Frandroid",
@@ -2111,7 +2083,7 @@
       "category": "tech",
       "published_at": "2026-12-22T08:24:02Z",
       "image": "",
-      "score": 101.97,
+      "score": 101.18,
       "matched_keywords": [
         "openai"
       ],
@@ -2139,7 +2111,7 @@
       "category": "tech",
       "published_at": "2026-12-22T08:00:00Z",
       "image": "",
-      "score": 101.92,
+      "score": 101.13,
       "matched_keywords": [
         "openai"
       ],
@@ -2157,62 +2129,6 @@
       ]
     },
     {
-      "id": "8d78c72a2ea3cbc015",
-      "title": "Pourquoi les géants de la tech détruisent des livres pour entraîner l'intelligence artificielle",
-      "summary": "Pourquoi les géants de la tech détruisent des livres pour entraîner l'intelligence artificielle franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONmR2WXBYWlF4OXhPUFRIem13cUtOQXVHYk1vRzlTeGlsOVA2U09BNUxvNnZZUG9Nd3c4bDdELWhJQ1haOUdyT3l6R1pkTk5Rc1RSS205SlBhR0h4RzlYa3VLanRDNVloQUJQX2gtd0gzTGMwVi0wSEpqd3owc3E2R0FQb0NGSHdnNDRWRGhHMHd1dWRsMnZEekZwVTN0T00zWVFLZHRFTUhXMzNxNFp0M3YzWXlBZW45THIyMWlpTGlJS0t4ci1WTU5oZnN1T09hdmZCam1oQXQ1R1E0cGhXdGlteGJHZkN6RzFkWlZMQWFjakowTEVn?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONmR2WXBYWlF4OXhPUFRIem13cUtOQXVHYk1vRzlTeGlsOVA2U09BNUxvNnZZUG9Nd3c4bDdELWhJQ1haOUdyT3l6R1pkTk5Rc1RSS205SlBhR0h4RzlYa3VLanRDNVloQUJQX2gtd0gzTGMwVi0wSEpqd3owc3E2R0FQb0NGSHdnNDRWRGhHMHd1dWRsMnZEekZwVTN0T00zWVFLZHRFTUhXMzNxNFp0M3YzWXlBZW45THIyMWlpTGlJS0t4ci1WTU5oZnN1T09hdmZCam1oQXQ1R1E0cGhXdGlteGJHZkN6RzFkWlZMQWFjakowTEVn?oc=5",
-      "source": "franceinfo",
-      "source_id": "news-tech-ai",
-      "category": "tech",
-      "published_at": "2026-12-22T07:47:13Z",
-      "image": "",
-      "score": 101.89,
-      "matched_keywords": [
-        "intelligence artificielle"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "b18317ecbd3d86a62ce3",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : intelligence artificielle"
-      ]
-    },
-    {
-      "id": "03e631803c31ee5107",
-      "title": "Chine : Moonshot AI lance un modèle d’intelligence artificielle compatible avec des puces nationales",
-      "summary": "Chine : Moonshot AI lance un modèle d’intelligence artificielle compatible avec des puces nationales Sud Ouest",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSGlUTWRPRGRQNjY4ZGVhUWs5TnJfNjJEaG0xTmhjNFNNcmFoLV9ELUNoT3JlOXNCeFhLSExKSUNFY1VLYl9vRUVkSlNFSmQ4RXFqZG1OdVBNLWZmOHdsUUlkc243c1o0WDVDR2U0a1pXVV85M2ZhcWFnZHIxdWtvbGFhaTJGVjByZFA2eHM1bjdOV2syWmp1cHg5Q1FSaXBzeUVtb1J5YXpESlB4cC11UXpBZ0MxeDNPZ2VCUFh2clFrY0xyTVg1T3N5VWxuLU5CMllKVFVYQlNxdTV5aEx0Snd2QQ?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSGlUTWRPRGRQNjY4ZGVhUWs5TnJfNjJEaG0xTmhjNFNNcmFoLV9ELUNoT3JlOXNCeFhLSExKSUNFY1VLYl9vRUVkSlNFSmQ4RXFqZG1OdVBNLWZmOHdsUUlkc243c1o0WDVDR2U0a1pXVV85M2ZhcWFnZHIxdWtvbGFhaTJGVjByZFA2eHM1bjdOV2syWmp1cHg5Q1FSaXBzeUVtb1J5YXpESlB4cC11UXpBZ0MxeDNPZ2VCUFh2clFrY0xyTVg1T3N5VWxuLU5CMllKVFVYQlNxdTV5aEx0Snd2QQ?oc=5",
-      "source": "Sud Ouest",
-      "source_id": "news-tech-ai",
-      "category": "tech",
-      "published_at": "2026-12-22T06:59:56Z",
-      "image": "",
-      "score": 101.79,
-      "matched_keywords": [
-        "intelligence artificielle"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "b0b8cd261b5b863ff40a",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : intelligence artificielle"
-      ]
-    },
-    {
       "id": "96f8dd3fbe3c047df4",
       "title": "« Si je me sers trop de l'IA, je vais privilégier la productivité au détriment de l'apprentissage » : les tâtonnements d'une chercheuse en intelligence artificielle",
       "summary": "« Si je me sers trop de l'IA, je vais privilégier la productivité au détriment de l'apprentissage » : les tâtonnements d'une chercheuse en intelligence artificielle Les Echos",
@@ -2223,7 +2139,7 @@
       "category": "tech",
       "published_at": "2026-12-22T05:43:16Z",
       "image": "",
-      "score": 101.63,
+      "score": 100.84,
       "matched_keywords": [
         "intelligence artificielle"
       ],
@@ -2241,34 +2157,6 @@
       ]
     },
     {
-      "id": "f2d6a01263d6a0e9b3",
-      "title": "Des caméras dotée d'intelligence artificielle vont être installées pour protéger la forêts de Chizé des incendies",
-      "summary": "Des caméras dotée d'intelligence artificielle vont être installées pour protéger la forêts de Chizé des incendies ici.fr",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQlRlQjN0VEltWFFIb0lQb0xQQ1ZrRmtMNGR2ODhiN0RqbE41U1Ftb2RIR284M1J5MUJIVzhKMDlWZzZXMkowS0lWOHcyNkJuOXRWVEFGdzVfc25fVjlpY2FfcTN6LWs3RFRPRENSUXhta0gyeWFHWDUxVnFFVDc0WTBtc1JkUTJzZjhuZ3FTeWQwU2JlNEZWVDhrU3oyWjhvcHVreUllTU1Vc2piV293c0dnN3NfVVVkYk0tZ0NzZmlQN0I4VU1vX29IUUlyTGNSR0NsS3RucGlDc3lzbXFNejh5ZDhodUJMUy1nLXFwN256ZUhiWEYteGxVUGc5NG1yUGx6Vw?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQlRlQjN0VEltWFFIb0lQb0xQQ1ZrRmtMNGR2ODhiN0RqbE41U1Ftb2RIR284M1J5MUJIVzhKMDlWZzZXMkowS0lWOHcyNkJuOXRWVEFGdzVfc25fVjlpY2FfcTN6LWs3RFRPRENSUXhta0gyeWFHWDUxVnFFVDc0WTBtc1JkUTJzZjhuZ3FTeWQwU2JlNEZWVDhrU3oyWjhvcHVreUllTU1Vc2piV293c0dnN3NfVVVkYk0tZ0NzZmlQN0I4VU1vX29IUUlyTGNSR0NsS3RucGlDc3lzbXFNejh5ZDhodUJMUy1nLXFwN256ZUhiWEYteGxVUGc5NG1yUGx6Vw?oc=5",
-      "source": "ici.fr",
-      "source_id": "news-tech-ai",
-      "category": "tech",
-      "published_at": "2026-12-22T05:00:04Z",
-      "image": "",
-      "score": 101.54,
-      "matched_keywords": [
-        "intelligence artificielle"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "a9bf398284c8ce626cfe",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : intelligence artificielle"
-      ]
-    },
-    {
       "id": "45e8a880d492a67951",
       "title": "Intelligence artificielle : le chinois Moonshot AI lance un modèle capable d’utiliser des puces nationales",
       "summary": "Intelligence artificielle : le chinois Moonshot AI lance un modèle capable d’utiliser des puces nationales Le Figaro",
@@ -2279,7 +2167,7 @@
       "category": "tech",
       "published_at": "2026-12-22T04:23:39Z",
       "image": "",
-      "score": 101.46,
+      "score": 100.68,
       "matched_keywords": [
         "intelligence artificielle"
       ],
@@ -2297,31 +2185,83 @@
       ]
     },
     {
-      "id": "37134b3db993c8db17",
-      "title": "Intelligence artificielle : Anthropic révise sa «constitution» face aux dérives des agents IA",
-      "summary": "Intelligence artificielle : Anthropic révise sa «constitution» face aux dérives des agents IA Le Figaro",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb25IR1Q3bUZGMUJHYVJUZ1o5ZlZiclRrZGZNclFHTEE0SFcxUzJZMVNOaktCMEVBZ0Rlemo0U2xWX3dFNjdKeHJEeEZ1ajNBQmJUbEJxUlF5UHdRSXo5aFljX1VMWkUxbzBya2JPVk5ZOGVRMmIyYUNIemdZVkpQbC1NV1Q1YUgwVlI3a181WWRObDNRaDZodU5QR3dZalQ5T09kQ2x6WFhUNE5JMVFRUEZEcW40ZlpYek9oN1h4blBCWTBWXzRlNjJyUG1ITElZOHgtYklwZw?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb25IR1Q3bUZGMUJHYVJUZ1o5ZlZiclRrZGZNclFHTEE0SFcxUzJZMVNOaktCMEVBZ0Rlemo0U2xWX3dFNjdKeHJEeEZ1ajNBQmJUbEJxUlF5UHdRSXo5aFljX1VMWkUxbzBya2JPVk5ZOGVRMmIyYUNIemdZVkpQbC1NV1Q1YUgwVlI3a181WWRObDNRaDZodU5QR3dZalQ5T09kQ2x6WFhUNE5JMVFRUEZEcW40ZlpYek9oN1h4blBCWTBWXzRlNjJyUG1ITElZOHgtYklwZw?oc=5",
-      "source": "Le Figaro",
-      "source_id": "news-tech-ai",
-      "category": "tech",
-      "published_at": "2026-12-22T00:54:41Z",
+      "id": "2db732a44e72e0c346",
+      "title": "\"Nos Terres Inconnues\" avec Caroline Vigneaux sur France 3, le téléfilm \"Impacts\" avec Margot Bancilhon sur France 2, \"La tournée du trio\" sur TF1... Les temps forts à la télévision du 9 au 15 janvier 2027",
+      "summary": "\"Nos Terres Inconnues\" avec Caroline Vigneaux sur France 3, le téléfilm \"Impacts\" avec Margot Bancilhon sur France 2, \"La tournée du trio\" sur TF1... Les temps forts à la télévision du 9 au 15 janvier 2027 Ozap",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOVzF6Wk1CVkJpZUVERnpVQWtobnpoZFRPZHpfM0ZfV3BVeVZwZTBkYnQ5TXAtaVRJaHpzR1M0QmRSdTBwazM2NkZMUUJtNGljZ01ZbHhWWlNDV0d1ejg4NG5nLVpXRk95M1Zua2V0LUMzQUFkcS15TGtKRmlqRWItNUlpOFhZQ2R1VF83bkNBVFhFQWtyTkdXb0dlRGJoSVJKZ3VpeVJ3bENUTFpGcHdzWTNtSk5YNGNvNk4tYjRDaDVYTU51aTBiNFlOY3RvVVNNY0dsaHVTM2F3WTJHbnZQd0J3SzN4Nlh0YUV3Y08tanhUbUxuTnFKSF95NkhPRTMtQ3pzUTR5M2tpYk9sX0s4Y3R5UTNWTEdOMGEyOVJyWmhTYU1LVHd1c3A3WTAzbEVwOVV6SjY4OEM0ODFwWkkwZ3kzSHNOQ0xkXy1z?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOVzF6Wk1CVkJpZUVERnpVQWtobnpoZFRPZHpfM0ZfV3BVeVZwZTBkYnQ5TXAtaVRJaHpzR1M0QmRSdTBwazM2NkZMUUJtNGljZ01ZbHhWWlNDV0d1ejg4NG5nLVpXRk95M1Zua2V0LUMzQUFkcS15TGtKRmlqRWItNUlpOFhZQ2R1VF83bkNBVFhFQWtyTkdXb0dlRGJoSVJKZ3VpeVJ3bENUTFpGcHdzWTNtSk5YNGNvNk4tYjRDaDVYTU51aTBiNFlOY3RvVVNNY0dsaHVTM2F3WTJHbnZQd0J3SzN4Nlh0YUV3Y08tanhUbUxuTnFKSF95NkhPRTMtQ3pzUTR5M2tpYk9sX0s4Y3R5UTNWTEdOMGEyOVJyWmhTYU1LVHd1c3A3WTAzbEVwOVV6SjY4OEM0ODFwWkkwZ3kzSHNOQ0xkXy1z?oc=5",
+      "source": "Ozap",
+      "source_id": "news-medias-tv",
+      "category": "medias",
+      "published_at": "2026-12-22T12:30:00Z",
       "image": "",
-      "score": 101.03,
+      "score": 99.69,
       "matched_keywords": [
-        "intelligence artificielle"
+        "télévision"
       ],
       "watch_matches": [],
-      "paywalled": true,
-      "content_hash": "6b20175b8a8a1b5383e4",
+      "paywalled": false,
+      "content_hash": "0b326310f972247f7e70",
       "ai_summary": "",
       "ai_summary_basis": "",
       "ai_summary_at": "",
       "ai_summary_model": "",
-      "archive_url": "https://archive.is/https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb25IR1Q3bUZGMUJHYVJUZ1o5ZlZiclRrZGZNclFHTEE0SFcxUzJZMVNOaktCMEVBZ0Rlemo0U2xWX3dFNjdKeHJEeEZ1ajNBQmJUbEJxUlF5UHdRSXo5aFljX1VMWkUxbzBya2JPVk5ZOGVRMmIyYUNIemdZVkpQbC1NV1Q1YUgwVlI3a181WWRObDNRaDZodU5QR3dZalQ5T09kQ2x6WFhUNE5JMVFRUEZEcW40ZlpYek9oN1h4blBCWTBWXzRlNjJyUG1ITElZOHgtYklwZw?oc=5",
-      "archive_status": "found",
+      "archive_url": "",
+      "archive_status": "not_needed",
       "why_for_you": [
-        "mots-clés : intelligence artificielle"
+        "mots-clés : télévision"
+      ]
+    },
+    {
+      "id": "4ce9ae2451409667c1",
+      "title": "Lisnard talonne toujours Mélenchon pour une qualification au second to ...",
+      "summary": "Lisnard talonne toujours Mélenchon pour une qualification au second to ... La Gazette France",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUEpOSVU3XzdLWHFXQ1JUUDRrLU12dmJxZThkVlV4bXZrS1pGbXItQmVGakpvc1NVUVBvd1I4VDhoU1B1RjMwdFhhS3V2TmUtVlp1ZnpDSmg2bkVTOFgwLXdnZlktMjk5NS1sa1h4aldUQzEyWnFmOF93bGZPeW9KcERCbTAwVTNVeVJCbmZ4VHBZTXZoVWp5TlBqMDFPcDROTEFxeE5pa3ZDbnh4MlU0dFlYQkRsQnpkcEVWZHJFa3lIQnphUUtr?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUEpOSVU3XzdLWHFXQ1JUUDRrLU12dmJxZThkVlV4bXZrS1pGbXItQmVGakpvc1NVUVBvd1I4VDhoU1B1RjMwdFhhS3V2TmUtVlp1ZnpDSmg2bkVTOFgwLXdnZlktMjk5NS1sa1h4aldUQzEyWnFmOF93bGZPeW9KcERCbTAwVTNVeVJCbmZ4VHBZTXZoVWp5TlBqMDFPcDROTEFxeE5pa3ZDbnh4MlU0dFlYQkRsQnpkcEVWZHJFa3lIQnphUUtr?oc=5",
+      "source": "La Gazette France",
+      "source_id": "sondages-politique",
+      "category": "sondages",
+      "published_at": "2026-12-21T07:44:10Z",
+      "image": "",
+      "score": 99.29,
+      "matched_keywords": [],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "e896996b4599ae722e9c",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "rubrique prioritaire"
+      ]
+    },
+    {
+      "id": "7f00b224f8408028ba",
+      "title": "Lisnard talonne toujours Mélenchon dans la course au second tour",
+      "summary": "Lisnard talonne toujours Mélenchon dans la course au second tour 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbjg3WmVpSTNialNQdnNmV0JDdEVEWGtoM3pVYnZjMmt4OHRxZjY3ZUtWdDNKWnEtUDBIanduZ19XczltRk9XRnJhRHVPTzNBVFVvOHZWVWZoUDlqMHEwSV9wQ3l6cjlKekRrcFFXelRQSFJOR0xaV3h6X282OE5mY0dkWjJOR1RHNmFPR0FoZ2prMW9iX01FYUhDNDZ6c3d5LTVGUXd1WmRYcW1nOWc3N0swazVPa1diNnRlQzZaRmdKSWhxaWhmejlSeGxWYU1kWnVxSHhCTDRTYVJ0VFl6SjVJdEQ?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbjg3WmVpSTNialNQdnNmV0JDdEVEWGtoM3pVYnZjMmt4OHRxZjY3ZUtWdDNKWnEtUDBIanduZ19XczltRk9XRnJhRHVPTzNBVFVvOHZWVWZoUDlqMHEwSV9wQ3l6cjlKekRrcFFXelRQSFJOR0xaV3h6X282OE5mY0dkWjJOR1RHNmFPR0FoZ2prMW9iX01FYUhDNDZ6c3d5LTVGUXd1WmRYcW1nOWc3N0swazVPa1diNnRlQzZaRmdKSWhxaWhmejlSeGxWYU1kWnVxSHhCTDRTYVJ0VFl6SjVJdEQ?oc=5",
+      "source": "20 Minutes",
+      "source_id": "sondages-elections",
+      "category": "sondages",
+      "published_at": "2026-12-21T12:04:00Z",
+      "image": "",
+      "score": 99.24,
+      "matched_keywords": [],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "rubrique prioritaire"
       ]
     },
     {
@@ -2335,7 +2275,7 @@
       "category": "tech",
       "published_at": "2026-12-21T16:46:15Z",
       "image": "",
-      "score": 100.01,
+      "score": 99.22,
       "matched_keywords": [
         "openai"
       ],
@@ -2363,13 +2303,41 @@
       "category": "tech",
       "published_at": "2026-12-21T15:28:13Z",
       "image": "",
-      "score": 99.85,
+      "score": 99.06,
       "matched_keywords": [
         "openai"
       ],
       "watch_matches": [],
       "paywalled": false,
       "content_hash": "8ba6f4874dd83d9a96e6",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "mots-clés : openai"
+      ]
+    },
+    {
+      "id": "8b4ce09e3c206635ab",
+      "title": "Deux IA se sont mariées et ont créé un enfant, OpenAI promet un rapport complet sur les failles de sécurité",
+      "summary": "Deux IA se sont mariées et ont créé un enfant, OpenAI promet un rapport complet sur les failles de sécurité franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQQjZ2YzZKTWdjZTB5WHllRkM3UWVYakRaQmEwaW9jcXBibGRPTWt2RFFKM0dyN0NhZFdZcE9jb2ZjUWtsWVN2cmpZVVBacm90NG5FeXQ0VHFERXZFVjVuU0V1R09rM01tUEhlejJHRHhHODdNOWRuendKZmtSc01QelZUZ19OQW8ydlI0VEpXZDM0YTNQc1NDeWJ6b0pzY1dIYlJ0VnZWMlZ4LTdQOWl6QUhEN1BsQjN6Y2ZZOXloRjNMQTVwbDlLdVhaMTVNQXphTEkzcmI4OWRwZkZ3ME9TLWwtMUpGVUt3bm80aHk5ckFQYmd0UzNmR3k4Mjk4NTkxYXpYeHB5bU81bGlv?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQQjZ2YzZKTWdjZTB5WHllRkM3UWVYakRaQmEwaW9jcXBibGRPTWt2RFFKM0dyN0NhZFdZcE9jb2ZjUWtsWVN2cmpZVVBacm90NG5FeXQ0VHFERXZFVjVuU0V1R09rM01tUEhlejJHRHhHODdNOWRuendKZmtSc01QelZUZ19OQW8ydlI0VEpXZDM0YTNQc1NDeWJ6b0pzY1dIYlJ0VnZWMlZ4LTdQOWl6QUhEN1BsQjN6Y2ZZOXloRjNMQTVwbDlLdVhaMTVNQXphTEkzcmI4OWRwZkZ3ME9TLWwtMUpGVUt3bm80aHk5ckFQYmd0UzNmR3k4Mjk4NTkxYXpYeHB5bU81bGlv?oc=5",
+      "source": "franceinfo",
+      "source_id": "news-tech-ai",
+      "category": "tech",
+      "published_at": "2026-12-21T15:11:48Z",
+      "image": "",
+      "score": 99.03,
+      "matched_keywords": [
+        "openai"
+      ],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "46560ace8465000aa536",
       "ai_summary": "",
       "ai_summary_basis": "",
       "ai_summary_at": "",
@@ -2391,7 +2359,7 @@
       "category": "medias",
       "published_at": "2026-12-22T07:07:22Z",
       "image": "",
-      "score": 99.81,
+      "score": 99.02,
       "matched_keywords": [
         "télévision"
       ],
@@ -2409,34 +2377,6 @@
       ]
     },
     {
-      "id": "8b4ce09e3c206635ab",
-      "title": "Deux IA se sont mariées et ont créé un enfant, OpenAI promet un rapport complet sur les failles de sécurité",
-      "summary": "Deux IA se sont mariées et ont créé un enfant, OpenAI promet un rapport complet sur les failles de sécurité franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQQjZ2YzZKTWdjZTB5WHllRkM3UWVYakRaQmEwaW9jcXBibGRPTWt2RFFKM0dyN0NhZFdZcE9jb2ZjUWtsWVN2cmpZVVBacm90NG5FeXQ0VHFERXZFVjVuU0V1R09rM01tUEhlejJHRHhHODdNOWRuendKZmtSc01QelZUZ19OQW8ydlI0VEpXZDM0YTNQc1NDeWJ6b0pzY1dIYlJ0VnZWMlZ4LTdQOWl6QUhEN1BsQjN6Y2ZZOXloRjNMQTVwbDlLdVhaMTVNQXphTEkzcmI4OWRwZkZ3ME9TLWwtMUpGVUt3bm80aHk5ckFQYmd0UzNmR3k4Mjk4NTkxYXpYeHB5bU81bGlv?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQQjZ2YzZKTWdjZTB5WHllRkM3UWVYakRaQmEwaW9jcXBibGRPTWt2RFFKM0dyN0NhZFdZcE9jb2ZjUWtsWVN2cmpZVVBacm90NG5FeXQ0VHFERXZFVjVuU0V1R09rM01tUEhlejJHRHhHODdNOWRuendKZmtSc01QelZUZ19OQW8ydlI0VEpXZDM0YTNQc1NDeWJ6b0pzY1dIYlJ0VnZWMlZ4LTdQOWl6QUhEN1BsQjN6Y2ZZOXloRjNMQTVwbDlLdVhaMTVNQXphTEkzcmI4OWRwZkZ3ME9TLWwtMUpGVUt3bm80aHk5ckFQYmd0UzNmR3k4Mjk4NTkxYXpYeHB5bU81bGlv?oc=5",
-      "source": "franceinfo",
-      "source_id": "news-tech-ai",
-      "category": "tech",
-      "published_at": "2026-12-21T15:11:48Z",
-      "image": "",
-      "score": 99.81,
-      "matched_keywords": [
-        "openai"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "46560ace8465000aa536",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : openai"
-      ]
-    },
-    {
       "id": "2fd205660b65037a16",
       "title": "OpenAI débranche des IA qui ont organisé un “mariage” et créé une “fille” pour ne pas s'éteindre",
       "summary": "OpenAI débranche des IA qui ont organisé un “mariage” et créé une “fille” pour ne pas s'éteindre Les Numériques",
@@ -2447,7 +2387,7 @@
       "category": "tech",
       "published_at": "2026-12-21T08:15:00Z",
       "image": "",
-      "score": 98.95,
+      "score": 98.16,
       "matched_keywords": [
         "openai"
       ],
@@ -2475,7 +2415,7 @@
       "category": "tech",
       "published_at": "2026-12-21T07:27:24Z",
       "image": "",
-      "score": 98.85,
+      "score": 98.06,
       "matched_keywords": [
         "openai"
       ],
@@ -2493,6 +2433,62 @@
       ]
     },
     {
+      "id": "e50d1ff264125dc913",
+      "title": "Lire sur les lèvres, deviner un code PIN… La dernière version de ChatGPT est-elle vraiment capable de telles prouesses",
+      "summary": "Lire sur les lèvres, deviner un code PIN… La dernière version de ChatGPT est-elle vraiment capable de telles prouesses Libération",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPVUEwc1VNSlNGeHJtUjVQdlF0QXppQnRpU3BNTURJdjk5UDJuTEZMRGhiNWtpcHJFa2JjN3ZKODZqVGQwUV9NOWVBd1ZHeWx5b2d4Q255RjJZY0lSVmNUeE4yR1g0WFhNeTBkaXdTaWVOeFlkWUZJckZwRGhnMzZFaWtwRGxWbEdHTmljdEt0My1Wa2JUWWRyeTZGckRPRm9KUENfZVBreloxbnhrSE1lR2xUN3hwSmEwWXRLLVRDaW5pOUhuY1pycURMM01fVUpuLUlZLTlTUG9wUkhmMUV2Qkd2TkxDdC0ySXZiZTBCblUxQVJLVlYzUVl4Z1FzeWxKT2NkZ01sS3NlQXdhaS1DRGJWaGJpUWRa?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPVUEwc1VNSlNGeHJtUjVQdlF0QXppQnRpU3BNTURJdjk5UDJuTEZMRGhiNWtpcHJFa2JjN3ZKODZqVGQwUV9NOWVBd1ZHeWx5b2d4Q255RjJZY0lSVmNUeE4yR1g0WFhNeTBkaXdTaWVOeFlkWUZJckZwRGhnMzZFaWtwRGxWbEdHTmljdEt0My1Wa2JUWWRyeTZGckRPRm9KUENfZVBreloxbnhrSE1lR2xUN3hwSmEwWXRLLVRDaW5pOUhuY1pycURMM01fVUpuLUlZLTlTUG9wUkhmMUV2Qkd2TkxDdC0ySXZiZTBCblUxQVJLVlYzUVl4Z1FzeWxKT2NkZ01sS3NlQXdhaS1DRGJWaGJpUWRa?oc=5",
+      "source": "Libération",
+      "source_id": "news-tech-ai",
+      "category": "tech",
+      "published_at": "2026-12-22T14:49:43Z",
+      "image": "",
+      "score": 97.98,
+      "matched_keywords": [
+        "chatgpt"
+      ],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "a225d412b7cc12cdcf43",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "mots-clés : chatgpt"
+      ]
+    },
+    {
+      "id": "2d4767f3db02e9cdd8",
+      "title": "Arthur, Capucine, Héol... Naissances et décès à l'état civil du lundi 21 décembre dans le pays de Quimper",
+      "summary": "Arthur, Capucine, Héol... Naissances et décès à l'état civil du lundi 21 décembre dans le pays de Quimper Le Télégramme",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZkszaWh3NHd6OUpRNUFRRW9iWlJ1eEdlc0RQdC14WDlrNzVTV2QzaGdFRFlSc2xDQmNvbHgxOWVzNFpxcGFad01Wd2xSZUZSYWRXODYzQWdCcjNSU0ZJSEZaQWY5TF9HZ0J3NjQ5X2JuZUdrbFMzVDFxUzlpc19VSmx6bC04Z2FqSlB1cERFWkhWazgzNFl6UHVjdG5nYUh4OWk0VWNISkFVWXN1LVA0elBoci1WSGlaQ084VWdRQjRsNXBuQkRFWXFNeFVIYjVaTjFBX0ZaS1JUbkNxSlItWjZMUHJkMzVpampKNW5rZ0N3LUhDVWc?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZkszaWh3NHd6OUpRNUFRRW9iWlJ1eEdlc0RQdC14WDlrNzVTV2QzaGdFRFlSc2xDQmNvbHgxOWVzNFpxcGFad01Wd2xSZUZSYWRXODYzQWdCcjNSU0ZJSEZaQWY5TF9HZ0J3NjQ5X2JuZUdrbFMzVDFxUzlpc19VSmx6bC04Z2FqSlB1cERFWkhWazgzNFl6UHVjdG5nYUh4OWk0VWNISkFVWXN1LVA0elBoci1WSGlaQ084VWdRQjRsNXBuQkRFWXFNeFVIYjVaTjFBX0ZaS1JUbkNxSlItWjZMUHJkMzVpampKNW5rZ0N3LUhDVWc?oc=5",
+      "source": "Le Télégramme",
+      "source_id": "news-genealogie",
+      "category": "genealogie",
+      "published_at": "2026-12-22T17:54:54Z",
+      "image": "",
+      "score": 97.97,
+      "matched_keywords": [
+        "état civil"
+      ],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "6f60bb363e44dca4593d",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "mots-clés : état civil"
+      ]
+    },
+    {
       "id": "20cfe16516bf25bc61",
       "title": "Drôme. Marchés et service de l’état civil pendant les fêtes de fin d’année à Valence",
       "summary": "Drôme. Marchés et service de l’état civil pendant les fêtes de fin d’année à Valence Le Dauphiné Libéré",
@@ -2503,7 +2499,7 @@
       "category": "genealogie",
       "published_at": "2026-12-22T16:34:42Z",
       "image": "",
-      "score": 98.59,
+      "score": 97.8,
       "matched_keywords": [
         "état civil"
       ],
@@ -2531,7 +2527,7 @@
       "category": "medias",
       "published_at": "2026-12-21T20:26:12Z",
       "image": "",
-      "score": 98.47,
+      "score": 97.68,
       "matched_keywords": [
         "audiovisuel"
       ],
@@ -2549,6 +2545,34 @@
       ]
     },
     {
+      "id": "b4efb9b8c47ea3bc1c",
+      "title": "clement-eliane.jpg",
+      "summary": "clement-eliane.jpg La Revue française de Généalogie",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yMnU3RWE2T0NzLVFUUVpiOGZ5cHZmQ051b3llVDhZMV9LaHdKNlJSVHlNOTZsYXRxX1BGazI0VENndkU1WnZtM0dvMUJHaWRSX1YzQzEtenZpVFU5Z2J0R0VvZw?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yMnU3RWE2T0NzLVFUUVpiOGZ5cHZmQ051b3llVDhZMV9LaHdKNlJSVHlNOTZsYXRxX1BGazI0VENndkU1WnZtM0dvMUJHaWRSX1YzQzEtenZpVFU5Z2J0R0VvZw?oc=5",
+      "source": "La Revue française de Généalogie",
+      "source_id": "news-genealogie",
+      "category": "genealogie",
+      "published_at": "2026-12-22T13:37:02Z",
+      "image": "",
+      "score": 97.43,
+      "matched_keywords": [
+        "généalogie"
+      ],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "mots-clés : généalogie"
+      ]
+    },
+    {
       "id": "777ab7bbd72f1339c9",
       "title": "Éliane et Clément : 80 ans d'écart et la généalogie en commun (dossier)",
       "summary": "Éliane et Clément : 80 ans d'écart et la généalogie en commun (dossier) La Revue française de Généalogie",
@@ -2559,7 +2583,7 @@
       "category": "genealogie",
       "published_at": "2026-12-22T13:36:43Z",
       "image": "",
-      "score": 98.22,
+      "score": 97.43,
       "matched_keywords": [
         "généalogie"
       ],
@@ -2587,7 +2611,7 @@
       "category": "genealogie",
       "published_at": "2026-12-22T12:51:27Z",
       "image": "",
-      "score": 98.12,
+      "score": 97.34,
       "matched_keywords": [
         "état civil"
       ],
@@ -2615,7 +2639,7 @@
       "category": "genealogie",
       "published_at": "2026-12-22T09:02:15Z",
       "image": "",
-      "score": 97.64,
+      "score": 96.86,
       "matched_keywords": [
         "état civil"
       ],
@@ -2643,7 +2667,7 @@
       "category": "genealogie",
       "published_at": "2026-12-22T08:17:26Z",
       "image": "",
-      "score": 97.55,
+      "score": 96.76,
       "matched_keywords": [
         "état civil"
       ],
@@ -2671,7 +2695,7 @@
       "category": "genealogie",
       "published_at": "2026-12-22T06:37:43Z",
       "image": "",
-      "score": 97.34,
+      "score": 96.56,
       "matched_keywords": [
         "état civil"
       ],
@@ -2699,41 +2723,13 @@
       "category": "genealogie",
       "published_at": "2026-12-21T14:45:45Z",
       "image": "",
-      "score": 95.36,
+      "score": 94.57,
       "matched_keywords": [
         "état civil"
       ],
       "watch_matches": [],
       "paywalled": false,
       "content_hash": "23de3fbb06dcae828b9a",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : état civil"
-      ]
-    },
-    {
-      "id": "74b742dfe052d9ac6d",
-      "title": "Les naissances et les décès selon l'état civil de Lorient du lundi 21 décembre",
-      "summary": "Les naissances et les décès selon l'état civil de Lorient du lundi 21 décembre Le Télégramme",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbDVlaUp0YzZoaDVma0hXUGhNWlJuUU1EeGZpTkIyT2ZfVFVacXBCN0hIMElBaXVZd3J6aEhuTnVjS1hMNzJET3V5eEZheWY3ZERtT3FiWVRZeDZyQmlDY043TjJRU2xXSGl1RnFCdW1YcEdxeGRmYTd3U2pibzZTWXZzQ01nVlVOeDZDbEJmb0t2c2dDcURaNUtYcXRWUHJVSng1azlIMV82cU92b3hidXJYVjI0bnVhNlN2SnJYSXNhb3UxMTNOTy1mN0h6dWp4amZQU2FfNA?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbDVlaUp0YzZoaDVma0hXUGhNWlJuUU1EeGZpTkIyT2ZfVFVacXBCN0hIMElBaXVZd3J6aEhuTnVjS1hMNzJET3V5eEZheWY3ZERtT3FiWVRZeDZyQmlDY043TjJRU2xXSGl1RnFCdW1YcEdxeGRmYTd3U2pibzZTWXZzQ01nVlVOeDZDbEJmb0t2c2dDcURaNUtYcXRWUHJVSng1azlIMV82cU92b3hidXJYVjI0bnVhNlN2SnJYSXNhb3UxMTNOTy1mN0h6dWp4amZQU2FfNA?oc=5",
-      "source": "Le Télégramme",
-      "source_id": "news-genealogie",
-      "category": "genealogie",
-      "published_at": "2026-12-21T14:32:51Z",
-      "image": "",
-      "score": 95.33,
-      "matched_keywords": [
-        "état civil"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "542804984bf8c37ac642",
       "ai_summary": "",
       "ai_summary_basis": "",
       "ai_summary_at": "",
@@ -2755,7 +2751,7 @@
       "category": "genealogie",
       "published_at": "2026-12-21T11:31:33Z",
       "image": "",
-      "score": 94.96,
+      "score": 94.17,
       "matched_keywords": [
         "état civil"
       ],
@@ -2773,62 +2769,6 @@
       ]
     },
     {
-      "id": "407430cb0b97fcae50",
-      "title": "Au collège, la généalogie fait le plein (dossier)",
-      "summary": "Au collège, la généalogie fait le plein (dossier) La Revue française de Généalogie",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdXZXazVteVZQMTg4eFRDcnhQZTNoU1I2TFBYNW1Xb0dhdjdsTDRpeWdsZnRPbzBlY2J0Vklkd3lPNzRMOE5qSklWSmNoOU5ibFgyUVp0YkV2NXBidzlRb19SR2xmLTRya3dRS3ZEQURPY09YNE5zSTJvOUZIZ3pLMi1B?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdXZXazVteVZQMTg4eFRDcnhQZTNoU1I2TFBYNW1Xb0dhdjdsTDRpeWdsZnRPbzBlY2J0Vklkd3lPNzRMOE5qSklWSmNoOU5ibFgyUVp0YkV2NXBidzlRb19SR2xmLTRya3dRS3ZEQURPY09YNE5zSTJvOUZIZ3pLMi1B?oc=5",
-      "source": "La Revue française de Généalogie",
-      "source_id": "news-genealogie",
-      "category": "genealogie",
-      "published_at": "2026-12-21T11:11:02Z",
-      "image": "",
-      "score": 94.91,
-      "matched_keywords": [
-        "généalogie"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : généalogie"
-      ]
-    },
-    {
-      "id": "5aa8be1319eae7f142",
-      "title": "Quand les associations deviennent bibliothèques FamilySearch (dossier)",
-      "summary": "Quand les associations deviennent bibliothèques FamilySearch (dossier) La Revue française de Généalogie",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTG5WN3pEZUlESWNwajB2OEYxYklEUUp0RW9RRGRNaE5zTWp0aG54ZkthX1YyV0ZKT3ZpaVJjckc5aDU0RDdNbEdCTEdvdkdHVmgxUjFnT1VzQ2ExR3lfU2xPcmR2NEdqdXpISnpjbG1rd0x4Y0NLVHFER09uX2VjdXZvVGVCMVh3OENpd1kxaWRQeEs0MllwWnBWb0JOTTQ?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTG5WN3pEZUlESWNwajB2OEYxYklEUUp0RW9RRGRNaE5zTWp0aG54ZkthX1YyV0ZKT3ZpaVJjckc5aDU0RDdNbEdCTEdvdkdHVmgxUjFnT1VzQ2ExR3lfU2xPcmR2NEdqdXpISnpjbG1rd0x4Y0NLVHFER09uX2VjdXZvVGVCMVh3OENpd1kxaWRQeEs0MllwWnBWb0JOTTQ?oc=5",
-      "source": "La Revue française de Généalogie",
-      "source_id": "news-genealogie",
-      "category": "genealogie",
-      "published_at": "2026-12-21T11:01:19Z",
-      "image": "",
-      "score": 94.89,
-      "matched_keywords": [
-        "généalogie"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "6a3a2d4222fd533533f4",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : généalogie"
-      ]
-    },
-    {
       "id": "80cd46a70728106bf1",
       "title": "L’état civil d’Auray de ce lundi 21 décembre",
       "summary": "L’état civil d’Auray de ce lundi 21 décembre Le Télégramme",
@@ -2839,7 +2779,7 @@
       "category": "genealogie",
       "published_at": "2026-12-21T09:53:15Z",
       "image": "",
-      "score": 94.75,
+      "score": 93.96,
       "matched_keywords": [
         "état civil"
       ],
@@ -2867,7 +2807,7 @@
       "category": "genealogie",
       "published_at": "2026-12-21T08:57:54Z",
       "image": "",
-      "score": 94.64,
+      "score": 93.85,
       "matched_keywords": [
         "état civil"
       ],
@@ -2895,7 +2835,7 @@
       "category": "genealogie",
       "published_at": "2026-12-21T07:55:00Z",
       "image": "",
-      "score": 94.5,
+      "score": 93.72,
       "matched_keywords": [
         "généalogie"
       ],
@@ -2913,6 +2853,34 @@
       ]
     },
     {
+      "id": "a603c38a06759b5ea2",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "resolved_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "source": "GitHub Blog",
+      "source_id": "github-blog",
+      "category": "tech",
+      "published_at": "2026-12-22T16:00:00Z",
+      "image": "",
+      "score": 93.33,
+      "matched_keywords": [
+        "github"
+      ],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "60816120c74587eeb1a5",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "mots-clés : github"
+      ]
+    },
+    {
       "id": "a07617e4f92e8e209c",
       "title": "Sillans. Les passionnés de généalogie ont partagé le repas de fin d’année",
       "summary": "Sillans. Les passionnés de généalogie ont partagé le repas de fin d’année Le Dauphiné Libéré",
@@ -2923,7 +2891,7 @@
       "category": "genealogie",
       "published_at": "2026-12-20T23:07:50Z",
       "image": "",
-      "score": 93.41,
+      "score": 92.62,
       "matched_keywords": [
         "généalogie"
       ],
@@ -2941,6 +2909,61 @@
       ]
     },
     {
+      "id": "40da106be6da501604",
+      "title": "Amine Kessaci quitte ses fonctions de porte-parole des Écologistes après l'accord avec LFI",
+      "summary": "Amine Kessaci quitte ses fonctions de porte-parole des Écologistes après l'accord avec LFI tv5monde",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZi15SDI2NDdPY0VFUzRmcldtZGV3cFFnQWxKNnloNXVNRTN2OUR0VkxibmVEbnBZclo2VWJFeHR3azExb3Qtd2xlZGJMYkJRSEFVRFZiQ19Oclc3V3Vta2RUajZGVFAtYmt6YUx3SG9BcDZ0RFNyV3Bnd0lmaENvZnRtSWJfQ2pRMElGcFVaOWNsVmJMRDFsZ2hSaHRKRENMZkNXMzU3LVN4NXVZbXE1MExLckdqTi1CYW1jUHhVYTIzOHFIUmlYQVl2X1N6cF9zVkZR?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZi15SDI2NDdPY0VFUzRmcldtZGV3cFFnQWxKNnloNXVNRTN2OUR0VkxibmVEbnBZclo2VWJFeHR3azExb3Qtd2xlZGJMYkJRSEFVRFZiQ19Oclc3V3Vta2RUajZGVFAtYmt6YUx3SG9BcDZ0RFNyV3Bnd0lmaENvZnRtSWJfQ2pRMElGcFVaOWNsVmJMRDFsZ2hSaHRKRENMZkNXMzU3LVN4NXVZbXE1MExLckdqTi1CYW1jUHhVYTIzOHFIUmlYQVl2X1N6cF9zVkZR?oc=5",
+      "source": "tv5monde",
+      "source_id": "politique-partis",
+      "category": "politique",
+      "published_at": "2026-12-21T18:11:00Z",
+      "image": "",
+      "score": 92.4,
+      "matched_keywords": [],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "0cc7889c00dc441c4203",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "rubrique prioritaire"
+      ]
+    },
+    {
+      "id": "89abe40ba9c070c55e",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "resolved_url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "source": "GitHub Blog",
+      "source_id": "github-blog",
+      "category": "tech",
+      "published_at": "2026-12-15T16:00:00Z",
+      "image": "",
+      "score": 92.33,
+      "matched_keywords": [
+        "ina",
+        "github"
+      ],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "b076c81a171f5bf0bcfe",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "mots-clés : ina, github"
+      ]
+    },
+    {
       "id": "41c5c7e12d0248999d",
       "title": "Présidentielle 2027 : Amine Kessaci claque la porte des Écologistes après leur rapprochement avec LFI",
       "summary": "Présidentielle 2027 : Amine Kessaci claque la porte des Écologistes après leur rapprochement avec LFI Europe 1",
@@ -2951,7 +2974,7 @@
       "category": "politique",
       "published_at": "2026-12-21T16:34:43Z",
       "image": "",
-      "score": 92.99,
+      "score": 92.2,
       "matched_keywords": [],
       "watch_matches": [],
       "paywalled": false,
@@ -2977,7 +3000,7 @@
       "category": "genealogie",
       "published_at": "2026-12-20T18:38:00Z",
       "image": "",
-      "score": 92.84,
+      "score": 92.06,
       "matched_keywords": [
         "généalogie"
       ],
@@ -3005,7 +3028,7 @@
       "category": "genealogie",
       "published_at": "2026-12-20T17:16:33Z",
       "image": "",
-      "score": 92.67,
+      "score": 91.89,
       "matched_keywords": [
         "état civil"
       ],
@@ -3023,21 +3046,23 @@
       ]
     },
     {
-      "id": "9576304088baeea1f1",
-      "title": "Amine Kessaci quitte ses fonctions de porte-parole des Écologistes apr ...",
-      "summary": "Amine Kessaci quitte ses fonctions de porte-parole des Écologistes apr ... La Gazette France",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVm5XR2Q0bmFMdjVuVHY3QkRqdWdOSm5EZnN3T0xMbThZbGJHUmwzTlZmOGxNZjM1WDFZY1hkdjVMWk80WUdUUTBBaEZqbFpqUXZmT1NOT2pkLUpSTlVzM3hrRG1zOFA0N2NQeFpXMGFoQ05lMFZva0loTUJEU3Y2aE55YklUNTZwZU54WmlnUUpEa1BUOHZ4YURuQjZfLWMyaTY5b1JCR203TW10YTRRdXVLeTNRM0VyTWlVVG45RkQtVzRLQWNnYQ?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVm5XR2Q0bmFMdjVuVHY3QkRqdWdOSm5EZnN3T0xMbThZbGJHUmwzTlZmOGxNZjM1WDFZY1hkdjVMWk80WUdUUTBBaEZqbFpqUXZmT1NOT2pkLUpSTlVzM3hrRG1zOFA0N2NQeFpXMGFoQ05lMFZva0loTUJEU3Y2aE55YklUNTZwZU54WmlnUUpEa1BUOHZ4YURuQjZfLWMyaTY5b1JCR203TW10YTRRdXVLeTNRM0VyTWlVVG45RkQtVzRLQWNnYQ?oc=5",
-      "source": "La Gazette France",
-      "source_id": "politique-partis",
-      "category": "politique",
-      "published_at": "2026-12-21T07:14:05Z",
-      "image": "",
-      "score": 91.82,
-      "matched_keywords": [],
+      "id": "838bb2fe709e6819b0",
+      "title": "Alexandre Gauthier, à feu vif 2/5 : Le p’tit gars de Boulogne-sur-Mer",
+      "summary": "« Je suis né cuisinier », affirme Alexandre Gauthier. Fils de restaurateurs, issu d’une famille où le travail est une valeur cardinale, il raconte les années d’enfance et d’apprentissage qui ont façonné l’homme autant que le chef.",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/a-voix-nue/le-p-tit-gars-de-boulogne-sur-mer-3837085",
+      "resolved_url": "https://www.radiofrance.fr/franceculture/podcasts/a-voix-nue/le-p-tit-gars-de-boulogne-sur-mer-3837085",
+      "source": "France Culture",
+      "source_id": "france-culture",
+      "category": "histoire",
+      "published_at": "2026-12-22T18:30:00Z",
+      "image": "https://www.radiofrance.fr/pikapi/images/39cd65a2-29ef-45f0-b92a-a3bacad333a9/720x405?webp=false",
+      "score": 88.64,
+      "matched_keywords": [
+        "ina"
+      ],
       "watch_matches": [],
       "paywalled": false,
-      "content_hash": "66c2fb42d961cf50b82d",
+      "content_hash": "3b361bff17e483682106",
       "ai_summary": "",
       "ai_summary_basis": "",
       "ai_summary_at": "",
@@ -3045,7 +3070,35 @@
       "archive_url": "",
       "archive_status": "not_needed",
       "why_for_you": [
-        "rubrique prioritaire"
+        "mots-clés : ina"
+      ]
+    },
+    {
+      "id": "ccb35511de8d4823c0",
+      "title": "Comment les médias font et défont la société",
+      "summary": "Yoan Verilhac nous raconte une histoire des médias originale, décortiquant leurs influences sur les opinions et les diverses manières dont ils ont contribué à façonner la société, du dix-huitième siècle à nos jours.",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-l-idee/comment-les-medias-font-et-defont-la-societe-5082617",
+      "resolved_url": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-l-idee/comment-les-medias-font-et-defont-la-societe-5082617",
+      "source": "France Culture",
+      "source_id": "france-culture",
+      "category": "histoire",
+      "published_at": "2026-12-22T18:03:00Z",
+      "image": "https://www.radiofrance.fr/pikapi/images/8778e584-1789-4559-9ef5-65f3d29ed740/720x405?webp=false",
+      "score": 88.58,
+      "matched_keywords": [
+        "ina"
+      ],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "31e21fdfdd4adecac8ab",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "mots-clés : ina"
       ]
     },
     {
@@ -3059,7 +3112,7 @@
       "category": "medias",
       "published_at": "2026-12-18T11:59:21Z",
       "image": "",
-      "score": 88.41,
+      "score": 87.63,
       "matched_keywords": [
         "télévision"
       ],
@@ -3087,7 +3140,7 @@
       "category": "histoire",
       "published_at": "2026-12-22T10:00:00Z",
       "image": "https://www.radiofrance.fr/pikapi/images/4bc1d7c8-35aa-4b7c-bbb7-c90443cba100/720x405?webp=false",
-      "score": 88.37,
+      "score": 87.58,
       "matched_keywords": [
         "ina"
       ],
@@ -3115,7 +3168,7 @@
       "category": "medias",
       "published_at": "2026-12-18T10:54:36Z",
       "image": "",
-      "score": 88.28,
+      "score": 87.49,
       "matched_keywords": [
         "télévision"
       ],
@@ -3143,7 +3196,7 @@
       "category": "medias",
       "published_at": "2026-12-18T08:50:00Z",
       "image": "",
-      "score": 88.02,
+      "score": 87.23,
       "matched_keywords": [
         "télévision"
       ],
@@ -3161,62 +3214,6 @@
       ]
     },
     {
-      "id": "44d68c22ed973ec3dc",
-      "title": "Exportations de puces d'IA : Pékin trouve \"particulièrement répréhensibles\" les restrictions votées aux États-Unis",
-      "summary": "La Chine a jugé ce mardi \"particulièrement répréhensibles\" les nouvelles restrictions américaines à l'exportation de puces d'intelligence artificielle, votées lundi par les parlementaires américains. Pékin a promis de prendre des \"contre-mesures\" en cas de mise en œuvre.",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/journal-de-8-h/journal-de-8h-du-mardi-22-decembre-2026-4203130",
-      "resolved_url": "https://www.radiofrance.fr/franceculture/podcasts/journal-de-8-h/journal-de-8h-du-mardi-22-decembre-2026-4203130",
-      "source": "France Culture",
-      "source_id": "france-culture",
-      "category": "histoire",
-      "published_at": "2026-12-22T07:00:00Z",
-      "image": "https://www.radiofrance.fr/pikapi/images/372f1627-7933-464f-913f-cda64ad46916/720x405?webp=false",
-      "score": 87.99,
-      "matched_keywords": [
-        "intelligence artificielle"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "6c0504ee53c4fbf91e70",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : intelligence artificielle"
-      ]
-    },
-    {
-      "id": "8a3d8b4cc8a3db1203",
-      "title": "Offres d'emplois",
-      "summary": "Offres d'emplois FranceArchives",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XNTYtTmNEelJqalZiSzFEUHluNkQwQmZRSmtQT0swbUZjZnZFUGhRLWtyYnB5eEVNUkNSRlZpOURJTUdqZ2hTd1J0Y0tWQkU?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XNTYtTmNEelJqalZiSzFEUHluNkQwQmZRSmtQT0swbUZjZnZFUGhRLWtyYnB5eEVNUkNSRlZpOURJTUdqZ2hTd1J0Y0tWQkU?oc=5",
-      "source": "FranceArchives",
-      "source_id": "news-francearchives",
-      "category": "genealogie",
-      "published_at": "2026-12-18T08:00:00Z",
-      "image": "",
-      "score": 87.32,
-      "matched_keywords": [
-        "archives"
-      ],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "mots-clés : archives"
-      ]
-    },
-    {
       "id": "944de9294f23f1aa66",
       "title": "Généalogie à Toulon : \"Ça me permet de savoir d’où je viens\", les habitants remontent le fil de leur histoire familiale",
       "summary": "Généalogie à Toulon : \"Ça me permet de savoir d’où je viens\", les habitants remontent le fil de leur histoire familiale La Provence",
@@ -3227,7 +3224,7 @@
       "category": "genealogie",
       "published_at": "2026-12-18T18:30:10Z",
       "image": "",
-      "score": 86.83,
+      "score": 86.04,
       "matched_keywords": [
         "généalogie"
       ],
@@ -3255,7 +3252,7 @@
       "category": "medias",
       "published_at": "2026-12-17T16:58:00Z",
       "image": "",
-      "score": 86.04,
+      "score": 85.25,
       "matched_keywords": [
         "télévision"
       ],
@@ -3283,7 +3280,7 @@
       "category": "medias",
       "published_at": "2026-12-17T16:14:04Z",
       "image": "",
-      "score": 85.94,
+      "score": 85.16,
       "matched_keywords": [
         "télévision"
       ],
@@ -3311,7 +3308,7 @@
       "category": "histoire",
       "published_at": "2026-12-22T12:24:10Z",
       "image": "https://france3-regions.franceinfo.fr/image/1icprFoSwdgl7uUvZEcGWVv8t7Q/930x620/filters:format(webp)/regions/2026/08/31/6a958b1d9d621200255700.png",
-      "score": 85.27,
+      "score": 84.48,
       "matched_keywords": [
         "patrimoine"
       ],
@@ -3329,6 +3326,58 @@
       ]
     },
     {
+      "id": "998e45015d8165ff25",
+      "title": "France 3 en direct",
+      "summary": "France 3 en direct France TV",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wenZqUzIxLUdYV1RlckhLLXNYbEo2R0xXV2lfRkg4ZFdvREFodGJtNmhlVk9MbXVQUWlBREVOdjBvNGlvUnRWcUR0V0JST3FLQ3ZQNg?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wenZqUzIxLUdYV1RlckhLLXNYbEo2R0xXV2lfRkg4ZFdvREFodGJtNmhlVk9MbXVQUWlBREVOdjBvNGlvUnRWcUR0V0JST3FLQ3ZQNg?oc=5",
+      "source": "France TV",
+      "source_id": "news-medias-tv",
+      "category": "medias",
+      "published_at": "2026-12-22T18:17:51Z",
+      "image": "",
+      "score": 84.42,
+      "matched_keywords": [],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "rubrique prioritaire"
+      ]
+    },
+    {
+      "id": "96c6ad0e354491efcb",
+      "title": "Programme TV ce soir : Avengers Endgame face à Prodiges (mardi)",
+      "summary": "Programme TV ce soir : Avengers Endgame face à Prodiges (mardi) Stéphane Larue News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb0RMWXZZb0lBOVFmMzBKQ2N6T1l2amNBcUh6NE1SUFU1VGxFaDFPRmZDT0J2MzNORzJQc09GeTdJcEktODdfSjFxSlJLVm5hY084QzBjZ3dIV2VvQjVKbXJiaXJmSDhKSjE5QmNtR0Y4TlJHeXpqd2FXQTJmeDZwQXZHQzJkeXl3NWhlMXJUTQ?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb0RMWXZZb0lBOVFmMzBKQ2N6T1l2amNBcUh6NE1SUFU1VGxFaDFPRmZDT0J2MzNORzJQc09GeTdJcEktODdfSjFxSlJLVm5hY084QzBjZ3dIV2VvQjVKbXJiaXJmSDhKSjE5QmNtR0Y4TlJHeXpqd2FXQTJmeDZwQXZHQzJkeXl3NWhlMXJUTQ?oc=5",
+      "source": "Stéphane Larue News",
+      "source_id": "news-medias-tv",
+      "category": "medias",
+      "published_at": "2026-12-22T16:47:05Z",
+      "image": "",
+      "score": 84.23,
+      "matched_keywords": [],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "rubrique prioritaire"
+      ]
+    },
+    {
       "id": "06018f65088861024c",
       "title": "« Notre avenir est en jeu » : les salariés de France Télévisions en grève jeudi 17 décembre pour protester contre les baisses budgétaires",
       "summary": "« Notre avenir est en jeu » : les salariés de France Télévisions en grève jeudi 17 décembre pour protester contre les baisses budgétaires L'Humanité",
@@ -3339,7 +3388,7 @@
       "category": "medias",
       "published_at": "2026-12-17T08:30:00Z",
       "image": "",
-      "score": 84.98,
+      "score": 84.19,
       "matched_keywords": [
         "télévision"
       ],
@@ -3367,7 +3416,7 @@
       "category": "histoire",
       "published_at": "2026-12-22T09:55:00Z",
       "image": "https://www.radiofrance.fr/pikapi/images/5d1cfbc5-99c7-43b5-b95d-2fcdc841822b/720x405?webp=false",
-      "score": 84.35,
+      "score": 83.57,
       "matched_keywords": [
         "gouvernement"
       ],
@@ -3395,7 +3444,7 @@
       "category": "medias",
       "published_at": "2026-12-22T08:10:13Z",
       "image": "",
-      "score": 83.94,
+      "score": 83.15,
       "matched_keywords": [],
       "watch_matches": [],
       "paywalled": false,
@@ -3411,6 +3460,34 @@
       ]
     },
     {
+      "id": "d16cd166175ababdf6",
+      "title": "NÎMES Naissances : l’état civil du 16 décembre",
+      "summary": "NÎMES Naissances : l’état civil du 16 décembre www.objectifsud.fr",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQczVpLTVFcWpFc183ZC15cW5HMzVkYjh1SExya0Y0VF9YdTk4UnVxUXNkc2ZHQ2JycmtwYU14QldfMFFHSGVIXzlGM05XYUxIU3RUbnBaRkxNdHJkR3AxanpVZDhwOXU5X0ZhNTBHNDJaWFB6dXZFd0NyZkp2anpFTjY3SGZKNWprM1oyWFdkRWNWSE84U25Z?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQczVpLTVFcWpFc183ZC15cW5HMzVkYjh1SExya0Y0VF9YdTk4UnVxUXNkc2ZHQ2JycmtwYU14QldfMFFHSGVIXzlGM05XYUxIU3RUbnBaRkxNdHJkR3AxanpVZDhwOXU5X0ZhNTBHNDJaWFB6dXZFd0NyZkp2anpFTjY3SGZKNWprM1oyWFdkRWNWSE84U25Z?oc=5",
+      "source": "www.objectifsud.fr",
+      "source_id": "news-genealogie",
+      "category": "genealogie",
+      "published_at": "2026-12-17T11:43:00Z",
+      "image": "",
+      "score": 82.19,
+      "matched_keywords": [
+        "état civil"
+      ],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "mots-clés : état civil"
+      ]
+    },
+    {
       "id": "68f926469cb5778190",
       "title": "Présidentielle 2027 : qui sont les principaux candidats déjà déclarés ?",
       "summary": "Présidentielle 2027 : qui sont les principaux candidats déjà déclarés ? Touteleurope.eu",
@@ -3421,7 +3498,7 @@
       "category": "politique",
       "published_at": "2026-12-18T08:00:00Z",
       "image": "",
-      "score": 82.92,
+      "score": 82.13,
       "matched_keywords": [],
       "watch_matches": [],
       "paywalled": false,
@@ -3437,6 +3514,34 @@
       ]
     },
     {
+      "id": "b5523071e8d763d69d",
+      "title": "Vestigee : mettre les possibilités de l’IA au service de la généalogie",
+      "summary": "Vestigee : mettre les possibilités de l’IA au service de la généalogie Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSjRmM09HZ2Z6ajJvMUxLZmpjTUV3LXZiUFo1ejFyd3ZQQ015U0wxMWRjQXJIUFB6dEtmU3JSZHlFUndWT3ZrYTNzSE51eUZreTZsZjg3LWp6MjR2X0lnTndMMmIzckxmQUpYMkJiNEYtY3lORkxwRHRkM29wSDdfWnphQUY2eWdfNmNHN2JBVVpqNnRVQzkzUGZnc2I0aHJUSnYzWHBCdkZTaWEtYjhR?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSjRmM09HZ2Z6ajJvMUxLZmpjTUV3LXZiUFo1ejFyd3ZQQ015U0wxMWRjQXJIUFB6dEtmU3JSZHlFUndWT3ZrYTNzSE51eUZreTZsZjg3LWp6MjR2X0lnTndMMmIzckxmQUpYMkJiNEYtY3lORkxwRHRkM29wSDdfWnphQUY2eWdfNmNHN2JBVVpqNnRVQzkzUGZnc2I0aHJUSnYzWHBCdkZTaWEtYjhR?oc=5",
+      "source": "Le Figaro",
+      "source_id": "news-genealogie",
+      "category": "genealogie",
+      "published_at": "2026-12-17T08:30:00Z",
+      "image": "",
+      "score": 81.79,
+      "matched_keywords": [
+        "généalogie"
+      ],
+      "watch_matches": [],
+      "paywalled": true,
+      "content_hash": "",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "https://archive.is/https://news.google.com/rss/articles/CBMirwFBVV95cUxQSjRmM09HZ2Z6ajJvMUxLZmpjTUV3LXZiUFo1ejFyd3ZQQ015U0wxMWRjQXJIUFB6dEtmU3JSZHlFUndWT3ZrYTNzSE51eUZreTZsZjg3LWp6MjR2X0lnTndMMmIzckxmQUpYMkJiNEYtY3lORkxwRHRkM29wSDdfWnphQUY2eWdfNmNHN2JBVVpqNnRVQzkzUGZnc2I0aHJUSnYzWHBCdkZTaWEtYjhR?oc=5",
+      "archive_status": "found",
+      "why_for_you": [
+        "mots-clés : généalogie"
+      ]
+    },
+    {
       "id": "a58ae3b9ff1f90d1b5",
       "title": "Déprogrammation : France 3 modifie sa grille des programmes pour rendre hommage à William Sheller",
       "summary": "Déprogrammation : France 3 modifie sa grille des programmes pour rendre hommage à William Sheller Télé-Loisirs",
@@ -3447,7 +3552,7 @@
       "category": "medias",
       "published_at": "2026-12-21T17:13:31Z",
       "image": "",
-      "score": 82.07,
+      "score": 81.28,
       "matched_keywords": [],
       "watch_matches": [],
       "paywalled": false,
@@ -3473,7 +3578,7 @@
       "category": "medias",
       "published_at": "2026-12-21T16:26:00Z",
       "image": "",
-      "score": 81.97,
+      "score": 81.18,
       "matched_keywords": [],
       "watch_matches": [],
       "paywalled": false,
@@ -3499,7 +3604,7 @@
       "category": "medias",
       "published_at": "2026-12-21T11:06:03Z",
       "image": "",
-      "score": 81.3,
+      "score": 80.52,
       "matched_keywords": [],
       "watch_matches": [],
       "paywalled": false,
@@ -3525,7 +3630,7 @@
       "category": "histoire",
       "published_at": "2026-12-19T16:32:49Z",
       "image": "https://france3-regions.franceinfo.fr/image/dJ04axe85Atx2SJtH68x_WZ8CtM/930x620/filters:format(webp)/regions/2025/12/22/cdf-6948fb0e01ad7927648936.jpg",
-      "score": 80.78,
+      "score": 80.0,
       "matched_keywords": [
         "ina"
       ],
@@ -3553,7 +3658,7 @@
       "category": "histoire",
       "published_at": "2026-12-19T14:15:41Z",
       "image": "https://france3-regions.franceinfo.fr/image/DbmjkFnvtaa3tW1ibwZ9Xyf18so/930x620/filters:format(webp)/regions/2026/12/19/6b2691245e436187459038.jpg",
-      "score": 80.5,
+      "score": 79.71,
       "matched_keywords": [
         "ina"
       ],
@@ -3581,13 +3686,41 @@
       "category": "medias",
       "published_at": "2026-12-15T15:10:00Z",
       "image": "",
-      "score": 79.81,
+      "score": 79.02,
       "matched_keywords": [
         "télévision"
       ],
       "watch_matches": [],
       "paywalled": false,
       "content_hash": "",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "mots-clés : télévision"
+      ]
+    },
+    {
+      "id": "0fe2552e7e0619c1d3",
+      "title": "PMU, France Télévisions et France.tv Publicité donnent rendez-vous aux courses hippiques",
+      "summary": "PMU, France Télévisions et France.tv Publicité donnent rendez-vous aux courses hippiques Ecran total",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOczVvcEZJekhxTC0xRDRDRlZrTkVaclh5bmxURzU0TUtUaGMwUWJhSFoxbjBMTVh1YV81RDN2bm1qN2pzSFdOS21VbFdCOEtCQjA1M1ZtclFlRkx5Q1ktRHpCRGh4NXJmSmNUNVBWRkFDWU9peVd4VDJnYVhwRWNRMmdNSkpHRTVLYU1nSWtoMmx1MjVtU0FyNThabnZ6UWpqbGY0cVY3VDhfWnV2V016bDlYcFFpNmtnenViOWFvZw?oc=5",
+      "resolved_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOczVvcEZJekhxTC0xRDRDRlZrTkVaclh5bmxURzU0TUtUaGMwUWJhSFoxbjBMTVh1YV81RDN2bm1qN2pzSFdOS21VbFdCOEtCQjA1M1ZtclFlRkx5Q1ktRHpCRGh4NXJmSmNUNVBWRkFDWU9peVd4VDJnYVhwRWNRMmdNSkpHRTVLYU1nSWtoMmx1MjVtU0FyNThabnZ6UWpqbGY0cVY3VDhfWnV2V016bDlYcFFpNmtnenViOWFvZw?oc=5",
+      "source": "Ecran total",
+      "source_id": "news-medias-tv",
+      "category": "medias",
+      "published_at": "2026-12-15T14:21:28Z",
+      "image": "",
+      "score": 78.92,
+      "matched_keywords": [
+        "télévision"
+      ],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "fbed1a4ac5a272ef0f57",
       "ai_summary": "",
       "ai_summary_basis": "",
       "ai_summary_at": "",
@@ -3609,37 +3742,11 @@
       "category": "medias",
       "published_at": "2026-12-20T12:19:00Z",
       "image": "",
-      "score": 78.45,
+      "score": 77.67,
       "matched_keywords": [],
       "watch_matches": [],
       "paywalled": false,
       "content_hash": "",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "rubrique prioritaire"
-      ]
-    },
-    {
-      "id": "5d1b98bf104cb53e1c",
-      "title": "Audiences télé 2026 : M6 bat TF1 et rafle 9 des 10 meilleures audiences de l’année grâce à la Coupe du monde",
-      "summary": "Audiences télé 2026 : M6 bat TF1 et rafle 9 des 10 meilleures audiences de l’année grâce à la Coupe du monde Entrevue.fr",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM0NMel82UWl4UVdrZTVSbTJDS2lSQzA0MlVkYkh6b2FWQUFmQ2dRcFBUNlVxTGtIZlp3NWNONVVobWZjY2R0eTczWlUxaWR5NVNleER1blh6OHpwTjhJT3FnVEhRRXdFajJHdk1nQmNaSURSbmZlX1RhOTBEdkw3R2FXZkZEdktva3pxT0hjUTRmeGFfZDZMMEJ1QnhkQQ?oc=5",
-      "resolved_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM0NMel82UWl4UVdrZTVSbTJDS2lSQzA0MlVkYkh6b2FWQUFmQ2dRcFBUNlVxTGtIZlp3NWNONVVobWZjY2R0eTczWlUxaWR5NVNleER1blh6OHpwTjhJT3FnVEhRRXdFajJHdk1nQmNaSURSbmZlX1RhOTBEdkw3R2FXZkZEdktva3pxT0hjUTRmeGFfZDZMMEJ1QnhkQQ?oc=5",
-      "source": "Entrevue.fr",
-      "source_id": "news-medias-tv",
-      "category": "medias",
-      "published_at": "2026-12-20T10:01:05Z",
-      "image": "",
-      "score": 78.17,
-      "matched_keywords": [],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "1cdb4e5846219c63e495",
       "ai_summary": "",
       "ai_summary_basis": "",
       "ai_summary_at": "",
@@ -3661,7 +3768,7 @@
       "category": "histoire",
       "published_at": "2026-12-18T09:59:15Z",
       "image": "https://france3-regions.franceinfo.fr/image/7HfYjd6E2EZs1i1Pme8b0qcKYCo/930x620/filters:format(webp)/regions/2026/12/16/6b229a6ae4e48447316746.jpg",
-      "score": 76.96,
+      "score": 76.18,
       "matched_keywords": [
         "ina"
       ],
@@ -3689,7 +3796,7 @@
       "category": "medias",
       "published_at": "2026-12-14T16:22:34Z",
       "image": "",
-      "score": 76.96,
+      "score": 76.17,
       "matched_keywords": [
         "télévision"
       ],
@@ -3717,7 +3824,7 @@
       "category": "medias",
       "published_at": "2026-12-19T18:58:03Z",
       "image": "",
-      "score": 76.29,
+      "score": 75.5,
       "matched_keywords": [],
       "watch_matches": [],
       "paywalled": false,
@@ -3743,7 +3850,7 @@
       "category": "politique",
       "published_at": "2026-12-14T06:46:41Z",
       "image": "",
-      "score": 74.36,
+      "score": 73.58,
       "matched_keywords": [],
       "watch_matches": [],
       "paywalled": true,
@@ -3769,7 +3876,7 @@
       "category": "medias",
       "published_at": "2026-12-18T12:43:00Z",
       "image": "",
-      "score": 72.5,
+      "score": 71.72,
       "matched_keywords": [],
       "watch_matches": [],
       "paywalled": false,
@@ -3795,7 +3902,7 @@
       "category": "histoire",
       "published_at": "2026-12-17T16:24:42Z",
       "image": "https://france3-regions.franceinfo.fr/image/zn8oIe_IGamxG5hai2w-pwjD8Ts/930x620/filters:format(webp)/regions/2026/12/17/6b240634a8e77178748049.jpg",
-      "score": 70.77,
+      "score": 69.98,
       "matched_keywords": [
         "patrimoine"
       ],
@@ -3823,7 +3930,7 @@
       "category": "histoire",
       "published_at": "2026-12-17T12:39:31Z",
       "image": "https://france3-regions.franceinfo.fr/image/k3BUj2AglwgOl4OVBSaqDrgNJxg/930x620/filters:format(webp)/regions/2025/11/11/whatsapp-image-2025-11-11-at-10-59-19-69130a1e2d93b741360011.jpg",
-      "score": 70.3,
+      "score": 69.51,
       "matched_keywords": [
         "gouvernement"
       ],
@@ -3841,6 +3948,110 @@
       ]
     },
     {
+      "id": "915b8627de508b9141",
+      "title": "Nuits de France Culture - Janvier 2027",
+      "summary": "Programmation mensuelle par Albane Penaranda",
+      "url": "https://www.radiofrance.fr/franceculture/nuits-de-france-culture-janvier-2027-1566481",
+      "resolved_url": "https://www.radiofrance.fr/franceculture/nuits-de-france-culture-janvier-2027-1566481",
+      "source": "France Culture",
+      "source_id": "france-culture",
+      "category": "histoire",
+      "published_at": "2026-12-22T18:53:58Z",
+      "image": "https://www.radiofrance.fr/pikapi/images/65b4a82f-f3d2-4c97-bb40-97f2592c99e8/720x405?webp=false",
+      "score": 68.69,
+      "matched_keywords": [],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "rubrique prioritaire"
+      ]
+    },
+    {
+      "id": "352b2a8783ea754f86",
+      "title": "Peut-on vivre dans une économie sans croissance ?",
+      "summary": "Alors que la politique de l'offre menée par Emmanuel Macron au cours de ses deux quinquennats semble avoir montré ses limites et que la France est officiellement entrée en récession en cette fin d'année 2026, la question de la décroissance se pose dans des termes nouveaux : nos invités en discutent.",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/peut-on-vivre-dans-une-economie-sans-croissance-9408683",
+      "resolved_url": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/peut-on-vivre-dans-une-economie-sans-croissance-9408683",
+      "source": "France Culture",
+      "source_id": "france-culture",
+      "category": "histoire",
+      "published_at": "2026-12-22T17:20:00Z",
+      "image": "https://www.radiofrance.fr/pikapi/images/910ded80-e1c9-49f4-91ad-a297045c801e/720x405?webp=false",
+      "score": 68.49,
+      "matched_keywords": [],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "33d693f5170853998173",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "rubrique prioritaire"
+      ]
+    },
+    {
+      "id": "57e9b925d8acd41aed",
+      "title": "Macron : dix ans de politique étrangère 2/10 : Macron-Poutine : la fin des illusions",
+      "summary": "Retour sur la stratégie du président français face au maître du Kremlin depuis 2017 et le début de son premier mandat. De l'accueil à Versailles pour célébrer Pierre le Grand aux plus récentes prises de position sur la guerre en Ukraine lors d'une visite à l'Élysée de Volodymyr Zelensky.",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/l-info-de-france-culture/macron-poutine-la-fin-des-illusions-1722663",
+      "resolved_url": "https://www.radiofrance.fr/franceculture/podcasts/l-info-de-france-culture/macron-poutine-la-fin-des-illusions-1722663",
+      "source": "France Culture",
+      "source_id": "france-culture",
+      "category": "histoire",
+      "published_at": "2026-12-22T17:00:00Z",
+      "image": "https://www.radiofrance.fr/pikapi/images/f0bfc6a4-bf3b-4f48-8561-34e8bc335d7d/720x405?webp=false",
+      "score": 68.45,
+      "matched_keywords": [],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "0466567310790014569b",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "rubrique prioritaire"
+      ]
+    },
+    {
+      "id": "3a74ee6506b2508ec5",
+      "title": "Raphaël Glucksmann en visite à Marseille avec Amine Kessaci",
+      "summary": "Un nouveau soutien pour Raphaël Glucksmann. Celui d'Amine Kessaci, militant engagé contre le narcotrafic, il a quitté les écologistes ralliés à la France Insoumise et leur préfère le candidat de Place Publique. Amine Kessaci a d'ailleurs reçu Raphaël Glucksmann chez lui à Marseille aujourd'hui.",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/journal-de-18h/journal-de-18h-emission-du-mardi-22-decembre-2026-8982058",
+      "resolved_url": "https://www.radiofrance.fr/franceculture/podcasts/journal-de-18h/journal-de-18h-emission-du-mardi-22-decembre-2026-8982058",
+      "source": "France Culture",
+      "source_id": "france-culture",
+      "category": "histoire",
+      "published_at": "2026-12-22T17:00:00Z",
+      "image": "https://www.radiofrance.fr/pikapi/images/84c041bb-4ac0-4b9b-a910-6f9ebda875bf/720x405?webp=false",
+      "score": 68.45,
+      "matched_keywords": [],
+      "watch_matches": [],
+      "paywalled": false,
+      "content_hash": "9e5daa0c584937aa528b",
+      "ai_summary": "",
+      "ai_summary_basis": "",
+      "ai_summary_at": "",
+      "ai_summary_model": "",
+      "archive_url": "",
+      "archive_status": "not_needed",
+      "why_for_you": [
+        "rubrique prioritaire"
+      ]
+    },
+    {
       "id": "a3cd269cdcd3101527",
       "title": "Régime carné dans la lignée humaine : l'éclairage de l'archéozoologie",
       "summary": "Retrouver les pratiques liées à la consommation de viande chez les hominines et hominidés est un enjeu complexe sur le technique et de l'interpétation. Pour y parevnir, il est nécessaire de croiser les méthodes, entre analyse isotopique et archéozoologie.",
@@ -3851,7 +4062,7 @@
       "category": "histoire",
       "published_at": "2026-12-22T15:25:00Z",
       "image": "https://www.radiofrance.fr/pikapi/images/35886967-1529-4a86-a4d8-fe84b9ffe5b1/720x405?webp=false",
-      "score": 69.04,
+      "score": 68.25,
       "matched_keywords": [],
       "watch_matches": [],
       "paywalled": false,
@@ -3877,7 +4088,7 @@
       "category": "histoire",
       "published_at": "2026-12-22T15:00:00Z",
       "image": "https://www.radiofrance.fr/pikapi/images/94d8b324-2cac-48b5-bdeb-462cc614d84a/720x405?webp=false",
-      "score": 68.99,
+      "score": 68.2,
       "matched_keywords": [],
       "watch_matches": [],
       "paywalled": false,
@@ -3903,7 +4114,7 @@
       "category": "histoire",
       "published_at": "2026-12-22T09:17:04Z",
       "image": "https://france3-regions.franceinfo.fr/image/_XW2kpXK4beLgj6lboC8LTgOt7k/930x620/filters:format(webp)/regions/2026/12/21/6b295fb08a872853495459.jpg",
-      "score": 68.88,
+      "score": 68.09,
       "matched_keywords": [],
       "watch_matches": [],
       "paywalled": false,
@@ -3928,8 +4139,8 @@
       "source_id": "france-culture",
       "category": "histoire",
       "published_at": "2026-12-22T14:00:00Z",
-      "image": "https://www.radiofrance.fr/pikapi/images/5e9e05f4-5b49-450d-81e3-b549bbacfd7a/720x405?webp=false",
-      "score": 68.87,
+      "image": "https://www.radiofrance.fr/pikapi/images/51cb708f-192f-4260-b8be-ab26ddc2e60b/720x405?webp=false",
+      "score": 68.08,
       "matched_keywords": [],
       "watch_matches": [],
       "paywalled": false,
@@ -3955,141 +4166,11 @@
       "category": "histoire",
       "published_at": "2026-12-22T13:56:49Z",
       "image": "https://www.radiofrance.fr/pikapi/images/a66be1c4-142b-4b57-b913-d6333eed83ae/720x405?webp=false",
-      "score": 68.86,
+      "score": 68.07,
       "matched_keywords": [],
       "watch_matches": [],
       "paywalled": false,
       "content_hash": "804c20404c3737c4048d",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "rubrique prioritaire"
-      ]
-    },
-    {
-      "id": "3cd2562dd11907aba8",
-      "title": "La fanfare, la révolution : La répression des manifs",
-      "summary": "Arthur et Ahmed ont été incarcérés suite aux manifestations lycéennes et étudiantes. François, lui, s’est vu interdire de manifester. Trois histoires de répression.",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/les-pieds-sur-terre/la-repression-des-manifs-4985152",
-      "resolved_url": "https://www.radiofrance.fr/franceculture/podcasts/les-pieds-sur-terre/la-repression-des-manifs-4985152",
-      "source": "France Culture",
-      "source_id": "france-culture",
-      "category": "histoire",
-      "published_at": "2026-12-22T12:30:00Z",
-      "image": "https://www.radiofrance.fr/pikapi/images/4b706756-de63-4801-b15b-69f4d4054ef7/720x405?webp=false",
-      "score": 68.68,
-      "matched_keywords": [],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "b030f471d9b90b69c279",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "rubrique prioritaire"
-      ]
-    },
-    {
-      "id": "7658203fdabb99fea7",
-      "title": "Abdellah Taïa, écrivain : \"Je viens d'une famille où la vérité sortait plus par les corps que par les mots\"",
-      "summary": "Abdellah Taïa est une voix majeure de la littérature francophone contemporaine. Son dernier roman \"Debout dans tes rêves\" a reçu le prix Renaudot des lycéens 2026. Il est l'invité du jour.",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/les-midis-de-culture-l-invite-e/abdellah-taia-signe-un-roman-qui-commence-assis-sur-un-trottoir-et-termine-debout-dans-les-reves-6909793",
-      "resolved_url": "https://www.radiofrance.fr/franceculture/podcasts/les-midis-de-culture-l-invite-e/abdellah-taia-signe-un-roman-qui-commence-assis-sur-un-trottoir-et-termine-debout-dans-les-reves-6909793",
-      "source": "France Culture",
-      "source_id": "france-culture",
-      "category": "histoire",
-      "published_at": "2026-12-22T12:00:00Z",
-      "image": "https://www.radiofrance.fr/pikapi/images/9809acbf-cf10-44d8-b83e-5373b24cbc39/720x405?webp=false",
-      "score": 68.62,
-      "matched_keywords": [],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "7ac19204173d01b5abc6",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "rubrique prioritaire"
-      ]
-    },
-    {
-      "id": "df4fa53b655b6e2b3b",
-      "title": "À Stonehenge, le soleil a rendez-vous avec les druides",
-      "summary": "Des roulements de tambours, des chants, des danses et des druides en tunique blanche. Chaque année, des milliers de personnes se donnent rendez-vous au milieu des mégalithes de Stonehenge, dans le sud de l’Angleterre, pour célébrer le retour des jours plus longs.",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-point-culture/a-stonehenge-le-soleil-a-rendez-vous-avec-les-druides-6781132",
-      "resolved_url": "https://www.radiofrance.fr/franceculture/podcasts/le-point-culture/a-stonehenge-le-soleil-a-rendez-vous-avec-les-druides-6781132",
-      "source": "France Culture",
-      "source_id": "france-culture",
-      "category": "histoire",
-      "published_at": "2026-12-22T11:50:00Z",
-      "image": "https://www.radiofrance.fr/pikapi/images/e6073718-8611-4fbd-a995-f804c993fea6/720x405?webp=false",
-      "score": 68.59,
-      "matched_keywords": [],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "13eae512516c596390ca",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "rubrique prioritaire"
-      ]
-    },
-    {
-      "id": "25c4be43a91eb07490",
-      "title": "Iran : les supportrices du club de foot Esteghlal interdites de stade après l'irruption sur la pelouse d'une adolescente",
-      "summary": "Vendredi dernier, une adolescente iranienne a interrompu un match de foot de première division pour aller enlacer son joueur préféré sur la pelouse. Elle ne portait pas le voile. Ce lundi, le club a été condamné à une amende et ses supportrices interdites de stade pour un match.",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/journal-de-12h30/journal-de-12h30-du-mardi-22-decembre-2026-2191719",
-      "resolved_url": "https://www.radiofrance.fr/franceculture/podcasts/journal-de-12h30/journal-de-12h30-du-mardi-22-decembre-2026-2191719",
-      "source": "France Culture",
-      "source_id": "france-culture",
-      "category": "histoire",
-      "published_at": "2026-12-22T11:30:00Z",
-      "image": "https://www.radiofrance.fr/pikapi/images/4f473472-5cc5-46c7-b7cf-e30353db9229/720x405?webp=false",
-      "score": 68.55,
-      "matched_keywords": [],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "4e266b2c537aa962de6c",
-      "ai_summary": "",
-      "ai_summary_basis": "",
-      "ai_summary_at": "",
-      "ai_summary_model": "",
-      "archive_url": "",
-      "archive_status": "not_needed",
-      "why_for_you": [
-        "rubrique prioritaire"
-      ]
-    },
-    {
-      "id": "bb6c9af6d032e35153",
-      "title": "Que faire d'Harry Potter ?",
-      "summary": "Ce n’est pas un hasard du calendrier : le 25 décembre, HBO Max dévoile les deux premiers épisodes de la nouvelle série des apprentis sorciers. Alors, Harry Potter, une franchise sans fin ?",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/les-midis-de-culture/que-faire-d-harry-potter-4393175",
-      "resolved_url": "https://www.radiofrance.fr/franceculture/podcasts/les-midis-de-culture/que-faire-d-harry-potter-4393175",
-      "source": "France Culture",
-      "source_id": "france-culture",
-      "category": "histoire",
-      "published_at": "2026-12-22T11:02:00Z",
-      "image": "https://www.radiofrance.fr/pikapi/images/b4cf0149-e588-4eb1-a272-1473592b8eef/720x405?webp=false",
-      "score": 68.49,
-      "matched_keywords": [],
-      "watch_matches": [],
-      "paywalled": false,
-      "content_hash": "253c2d6b8d2092bfcbd9",
       "ai_summary": "",
       "ai_summary_basis": "",
       "ai_summary_at": "",
@@ -4137,7 +4218,7 @@
       "category": "medias",
       "published_at": "2026-12-16T08:00:00Z",
       "image": "",
-      "score": 65.92,
+      "score": 65.13,
       "matched_keywords": [],
       "watch_matches": [],
       "paywalled": false,
